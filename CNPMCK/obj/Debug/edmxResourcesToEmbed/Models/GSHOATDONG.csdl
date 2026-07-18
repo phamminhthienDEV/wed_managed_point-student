@@ -1,0 +1,242 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="QLDRLModel3" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="GiamSatHoatDong">
+    <Key>
+      <PropertyRef Name="NguoiGiamSatId" />
+      <PropertyRef Name="HoatDongId" />
+    </Key>
+    <Property Name="NguoiGiamSatId" Type="Int32" Nullable="false" />
+    <Property Name="HoatDongId" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="NguoiGiamSat" Relationship="Self.FK__GiamSatHo__Nguoi__628FA481" FromRole="GiamSatHoatDong" ToRole="NguoiGiamSat" />
+  </EntityType>
+  <EntityType Name="KetQuaGiamSat">
+    <Key>
+      <PropertyRef Name="KetQuaId" />
+    </Key>
+    <Property Name="KetQuaId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="SinhVienId" Type="Int32" Nullable="false" />
+    <Property Name="HoatDongId" Type="Int32" Nullable="false" />
+    <Property Name="NguoiGiamSatId" Type="Int32" Nullable="false" />
+    <Property Name="DiemDat" Type="Decimal" Precision="5" Scale="2" />
+    <Property Name="TrangThai" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="NhanXet" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="NgayCham" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="NguoiGiamSat" Relationship="Self.FK__KetQuaGia__Nguoi__6D0D32F4" FromRole="KetQuaGiamSat" ToRole="NguoiGiamSat" />
+  </EntityType>
+  <EntityType Name="NguoiGiamSat">
+    <Key>
+      <PropertyRef Name="NguoiGiamSatId" />
+    </Key>
+    <Property Name="NguoiGiamSatId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="HoTen" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Email" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="DienThoai" Type="String" MaxLength="15" FixedLength="false" Unicode="true" />
+    <Property Name="Anh" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="GiamSatHoatDongs" Relationship="Self.FK__GiamSatHo__Nguoi__628FA481" FromRole="NguoiGiamSat" ToRole="GiamSatHoatDong" />
+    <NavigationProperty Name="KetQuaGiamSats" Relationship="Self.FK__KetQuaGia__Nguoi__6D0D32F4" FromRole="NguoiGiamSat" ToRole="KetQuaGiamSat" />
+    <NavigationProperty Name="TaiKhoans" Relationship="Self.FK__TaiKhoan__NguoiG__01142BA1" FromRole="NguoiGiamSat" ToRole="TaiKhoan" />
+  </EntityType>
+  <EntityType Name="PhongCTSV">
+    <Key>
+      <PropertyRef Name="PhongCTSVId" />
+    </Key>
+    <Property Name="PhongCTSVId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Ten" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Email" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="DienThoai" Type="String" MaxLength="15" FixedLength="false" Unicode="true" />
+    <Property Name="Anh" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="TaiKhoans" Relationship="Self.FK__TaiKhoan__PhongC__00200768" FromRole="PhongCTSV" ToRole="TaiKhoan" />
+    <NavigationProperty Name="ThongBaos" Relationship="Self.FK__ThongBao__PhongC__5070F446" FromRole="PhongCTSV" ToRole="ThongBao" />
+  </EntityType>
+  <EntityType Name="TaiKhoan">
+    <Key>
+      <PropertyRef Name="TaiKhoanId" />
+    </Key>
+    <Property Name="TaiKhoanId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="TenDangNhap" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="MatKhau" Type="String" MaxLength="255" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="VaiTroId" Type="Int32" Nullable="false" />
+    <Property Name="SinhVienId" Type="Int32" />
+    <Property Name="CoVanHocTapId" Type="Int32" />
+    <Property Name="PhongCTSVId" Type="Int32" />
+    <Property Name="NguoiGiamSatId" Type="Int32" />
+    <NavigationProperty Name="NguoiGiamSat" Relationship="Self.FK__TaiKhoan__NguoiG__01142BA1" FromRole="TaiKhoan" ToRole="NguoiGiamSat" />
+    <NavigationProperty Name="PhongCTSV" Relationship="Self.FK__TaiKhoan__PhongC__00200768" FromRole="TaiKhoan" ToRole="PhongCTSV" />
+    <NavigationProperty Name="VaiTro" Relationship="Self.FK__TaiKhoan__VaiTro__7D439ABD" FromRole="TaiKhoan" ToRole="VaiTro" />
+  </EntityType>
+  <EntityType Name="ThongBao">
+    <Key>
+      <PropertyRef Name="ThongBaoId" />
+    </Key>
+    <Property Name="ThongBaoId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="TieuDe" Type="String" MaxLength="150" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="NoiDung" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="NgayGui" Type="DateTime" Precision="3" />
+    <Property Name="PhongCTSVId" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="PhongCTSV" Relationship="Self.FK__ThongBao__PhongC__5070F446" FromRole="ThongBao" ToRole="PhongCTSV" />
+    <NavigationProperty Name="ThongBaoNguoiNhans" Relationship="Self.FK__ThongBaoN__Thong__5441852A" FromRole="ThongBao" ToRole="ThongBaoNguoiNhan" />
+  </EntityType>
+  <EntityType Name="ThongBaoNguoiNhan">
+    <Key>
+      <PropertyRef Name="ThongBaoId" />
+      <PropertyRef Name="VaiTroId" />
+      <PropertyRef Name="DoiTuongId" />
+    </Key>
+    <Property Name="ThongBaoId" Type="Int32" Nullable="false" />
+    <Property Name="VaiTroId" Type="Int32" Nullable="false" />
+    <Property Name="DoiTuongId" Type="Int32" Nullable="false" />
+    <Property Name="DaXem" Type="Boolean" />
+    <Property Name="NgayXem" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="ThongBao" Relationship="Self.FK__ThongBaoN__Thong__5441852A" FromRole="ThongBaoNguoiNhan" ToRole="ThongBao" />
+    <NavigationProperty Name="VaiTro" Relationship="Self.FK__ThongBaoN__VaiTr__5535A963" FromRole="ThongBaoNguoiNhan" ToRole="VaiTro" />
+  </EntityType>
+  <EntityType Name="VaiTro">
+    <Key>
+      <PropertyRef Name="VaiTroId" />
+    </Key>
+    <Property Name="VaiTroId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="TenVaiTro" Type="String" MaxLength="30" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="TaiKhoans" Relationship="Self.FK__TaiKhoan__VaiTro__7D439ABD" FromRole="VaiTro" ToRole="TaiKhoan" />
+    <NavigationProperty Name="ThongBaoNguoiNhans" Relationship="Self.FK__ThongBaoN__VaiTr__5535A963" FromRole="VaiTro" ToRole="ThongBaoNguoiNhan" />
+  </EntityType>
+  <Association Name="FK__GiamSatHo__Nguoi__628FA481">
+    <End Role="NguoiGiamSat" Type="Self.NguoiGiamSat" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="GiamSatHoatDong" Type="Self.GiamSatHoatDong" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="NguoiGiamSat">
+        <PropertyRef Name="NguoiGiamSatId" />
+      </Principal>
+      <Dependent Role="GiamSatHoatDong">
+        <PropertyRef Name="NguoiGiamSatId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__KetQuaGia__Nguoi__6D0D32F4">
+    <End Role="NguoiGiamSat" Type="Self.NguoiGiamSat" Multiplicity="1" />
+    <End Role="KetQuaGiamSat" Type="Self.KetQuaGiamSat" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="NguoiGiamSat">
+        <PropertyRef Name="NguoiGiamSatId" />
+      </Principal>
+      <Dependent Role="KetQuaGiamSat">
+        <PropertyRef Name="NguoiGiamSatId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TaiKhoan__NguoiG__01142BA1">
+    <End Role="NguoiGiamSat" Type="Self.NguoiGiamSat" Multiplicity="0..1" />
+    <End Role="TaiKhoan" Type="Self.TaiKhoan" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="NguoiGiamSat">
+        <PropertyRef Name="NguoiGiamSatId" />
+      </Principal>
+      <Dependent Role="TaiKhoan">
+        <PropertyRef Name="NguoiGiamSatId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TaiKhoan__PhongC__00200768">
+    <End Role="PhongCTSV" Type="Self.PhongCTSV" Multiplicity="0..1" />
+    <End Role="TaiKhoan" Type="Self.TaiKhoan" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="PhongCTSV">
+        <PropertyRef Name="PhongCTSVId" />
+      </Principal>
+      <Dependent Role="TaiKhoan">
+        <PropertyRef Name="PhongCTSVId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__ThongBao__PhongC__5070F446">
+    <End Role="PhongCTSV" Type="Self.PhongCTSV" Multiplicity="1" />
+    <End Role="ThongBao" Type="Self.ThongBao" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="PhongCTSV">
+        <PropertyRef Name="PhongCTSVId" />
+      </Principal>
+      <Dependent Role="ThongBao">
+        <PropertyRef Name="PhongCTSVId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TaiKhoan__VaiTro__7D439ABD">
+    <End Role="VaiTro" Type="Self.VaiTro" Multiplicity="1" />
+    <End Role="TaiKhoan" Type="Self.TaiKhoan" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="VaiTro">
+        <PropertyRef Name="VaiTroId" />
+      </Principal>
+      <Dependent Role="TaiKhoan">
+        <PropertyRef Name="VaiTroId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__ThongBaoN__Thong__5441852A">
+    <End Role="ThongBao" Type="Self.ThongBao" Multiplicity="1" />
+    <End Role="ThongBaoNguoiNhan" Type="Self.ThongBaoNguoiNhan" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ThongBao">
+        <PropertyRef Name="ThongBaoId" />
+      </Principal>
+      <Dependent Role="ThongBaoNguoiNhan">
+        <PropertyRef Name="ThongBaoId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__ThongBaoN__VaiTr__5535A963">
+    <End Role="VaiTro" Type="Self.VaiTro" Multiplicity="1" />
+    <End Role="ThongBaoNguoiNhan" Type="Self.ThongBaoNguoiNhan" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="VaiTro">
+        <PropertyRef Name="VaiTroId" />
+      </Principal>
+      <Dependent Role="ThongBaoNguoiNhan">
+        <PropertyRef Name="VaiTroId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="QLDRLEntities3" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="GiamSatHoatDongs" EntityType="Self.GiamSatHoatDong" />
+    <EntitySet Name="KetQuaGiamSats" EntityType="Self.KetQuaGiamSat" />
+    <EntitySet Name="NguoiGiamSats" EntityType="Self.NguoiGiamSat" />
+    <EntitySet Name="PhongCTSVs" EntityType="Self.PhongCTSV" />
+    <EntitySet Name="TaiKhoans" EntityType="Self.TaiKhoan" />
+    <EntitySet Name="ThongBaos" EntityType="Self.ThongBao" />
+    <EntitySet Name="ThongBaoNguoiNhans" EntityType="Self.ThongBaoNguoiNhan" />
+    <EntitySet Name="VaiTroes" EntityType="Self.VaiTro" />
+    <AssociationSet Name="FK__GiamSatHo__Nguoi__628FA481" Association="Self.FK__GiamSatHo__Nguoi__628FA481">
+      <End Role="NguoiGiamSat" EntitySet="NguoiGiamSats" />
+      <End Role="GiamSatHoatDong" EntitySet="GiamSatHoatDongs" />
+    </AssociationSet>
+    <AssociationSet Name="FK__KetQuaGia__Nguoi__6D0D32F4" Association="Self.FK__KetQuaGia__Nguoi__6D0D32F4">
+      <End Role="NguoiGiamSat" EntitySet="NguoiGiamSats" />
+      <End Role="KetQuaGiamSat" EntitySet="KetQuaGiamSats" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TaiKhoan__NguoiG__01142BA1" Association="Self.FK__TaiKhoan__NguoiG__01142BA1">
+      <End Role="NguoiGiamSat" EntitySet="NguoiGiamSats" />
+      <End Role="TaiKhoan" EntitySet="TaiKhoans" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TaiKhoan__PhongC__00200768" Association="Self.FK__TaiKhoan__PhongC__00200768">
+      <End Role="PhongCTSV" EntitySet="PhongCTSVs" />
+      <End Role="TaiKhoan" EntitySet="TaiKhoans" />
+    </AssociationSet>
+    <AssociationSet Name="FK__ThongBao__PhongC__5070F446" Association="Self.FK__ThongBao__PhongC__5070F446">
+      <End Role="PhongCTSV" EntitySet="PhongCTSVs" />
+      <End Role="ThongBao" EntitySet="ThongBaos" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TaiKhoan__VaiTro__7D439ABD" Association="Self.FK__TaiKhoan__VaiTro__7D439ABD">
+      <End Role="VaiTro" EntitySet="VaiTroes" />
+      <End Role="TaiKhoan" EntitySet="TaiKhoans" />
+    </AssociationSet>
+    <AssociationSet Name="FK__ThongBaoN__Thong__5441852A" Association="Self.FK__ThongBaoN__Thong__5441852A">
+      <End Role="ThongBao" EntitySet="ThongBaos" />
+      <End Role="ThongBaoNguoiNhan" EntitySet="ThongBaoNguoiNhans" />
+    </AssociationSet>
+    <AssociationSet Name="FK__ThongBaoN__VaiTr__5535A963" Association="Self.FK__ThongBaoN__VaiTr__5535A963">
+      <End Role="VaiTro" EntitySet="VaiTroes" />
+      <End Role="ThongBaoNguoiNhan" EntitySet="ThongBaoNguoiNhans" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

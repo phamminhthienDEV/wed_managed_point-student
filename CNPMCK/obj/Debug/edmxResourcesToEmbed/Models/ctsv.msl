@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="QLDRLModel1StoreContainer" CdmEntityContainer="QLDRLEntities1">
+    <EntitySetMapping Name="DangKyHoatDongs">
+      <EntityTypeMapping TypeName="QLDRLModel1.DangKyHoatDong">
+        <MappingFragment StoreEntitySet="DangKyHoatDong">
+          <ScalarProperty Name="DangKyId" ColumnName="DangKyId" />
+          <ScalarProperty Name="SinhVienId" ColumnName="SinhVienId" />
+          <ScalarProperty Name="HoatDongId" ColumnName="HoatDongId" />
+          <ScalarProperty Name="NgayDangKy" ColumnName="NgayDangKy" />
+          <ScalarProperty Name="TrangThai" ColumnName="TrangThai" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="HoatDongs">
+      <EntityTypeMapping TypeName="QLDRLModel1.HoatDong">
+        <MappingFragment StoreEntitySet="HoatDong">
+          <ScalarProperty Name="HoatDongId" ColumnName="HoatDongId" />
+          <ScalarProperty Name="Ten" ColumnName="Ten" />
+          <ScalarProperty Name="NoiDung" ColumnName="NoiDung" />
+          <ScalarProperty Name="NgayBatDau" ColumnName="NgayBatDau" />
+          <ScalarProperty Name="NgayKetThuc" ColumnName="NgayKetThuc" />
+          <ScalarProperty Name="DiemToiDa" ColumnName="DiemToiDa" />
+          <ScalarProperty Name="PhongCTSVId" ColumnName="PhongCTSVId" />
+          <ScalarProperty Name="DiaDiemId" ColumnName="DiaDiemId" />
+          <ScalarProperty Name="AnhPoster" ColumnName="AnhPoster" />
+          <ScalarProperty Name="SoLuongToiThieu" ColumnName="SoLuongToiThieu" />
+          <ScalarProperty Name="SoLuongToiDa" ColumnName="SoLuongToiDa" />
+          <ScalarProperty Name="TrangThai" ColumnName="TrangThai" />
+          <ScalarProperty Name="HocKy" ColumnName="HocKy" />
+          <ScalarProperty Name="NamHoc" ColumnName="NamHoc" />
+          <ScalarProperty Name="NgayMoDangKy" ColumnName="NgayMoDangKy" />
+          <ScalarProperty Name="HanDangKy" ColumnName="HanDangKy" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="PhongCTSVs">
+      <EntityTypeMapping TypeName="QLDRLModel1.PhongCTSV">
+        <MappingFragment StoreEntitySet="PhongCTSV">
+          <ScalarProperty Name="PhongCTSVId" ColumnName="PhongCTSVId" />
+          <ScalarProperty Name="Ten" ColumnName="Ten" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="DienThoai" ColumnName="DienThoai" />
+          <ScalarProperty Name="Anh" ColumnName="Anh" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="QLDRLModel1.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="DangKyHoatDong">
+    <Key>
+      <PropertyRef Name="DangKyId" />
+    </Key>
+    <Property Name="DangKyId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SinhVienId" Type="int" Nullable="false" />
+    <Property Name="HoatDongId" Type="int" Nullable="false" />
+    <Property Name="NgayDangKy" Type="datetime" />
+    <Property Name="TrangThai" Type="nvarchar" MaxLength="30" />
+  </EntityType>
+  <EntityType Name="HoatDong">
+    <Key>
+      <PropertyRef Name="HoatDongId" />
+    </Key>
+    <Property Name="HoatDongId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Ten" Type="nvarchar" MaxLength="150" Nullable="false" />
+    <Property Name="NoiDung" Type="nvarchar(max)" />
+    <Property Name="NgayBatDau" Type="datetime" Nullable="false" />
+    <Property Name="NgayKetThuc" Type="datetime" Nullable="false" />
+    <Property Name="DiemToiDa" Type="decimal" Precision="5" Scale="2" />
+    <Property Name="PhongCTSVId" Type="int" Nullable="false" />
+    <Property Name="DiaDiemId" Type="int" />
+    <Property Name="AnhPoster" Type="nvarchar" MaxLength="255" />
+    <Property Name="SoLuongToiThieu" Type="int" Nullable="false" />
+    <Property Name="SoLuongToiDa" Type="int" Nullable="false" />
+    <Property Name="TrangThai" Type="nvarchar" MaxLength="30" Nullable="false" />
+    <Property Name="HocKy" Type="int" Nullable="false" />
+    <Property Name="NamHoc" Type="nvarchar" MaxLength="20" Nullable="false" />
+    <Property Name="NgayMoDangKy" Type="datetime" Nullable="false" />
+    <Property Name="HanDangKy" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="PhongCTSV">
+    <Key>
+      <PropertyRef Name="PhongCTSVId" />
+    </Key>
+    <Property Name="PhongCTSVId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Ten" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="Email" Type="nvarchar" MaxLength="100" />
+    <Property Name="DienThoai" Type="nvarchar" MaxLength="15" />
+    <Property Name="Anh" Type="nvarchar" MaxLength="255" />
+  </EntityType>
+  <Association Name="FK__DangKyHoa__HoatD__5BE2A6F2">
+    <End Role="HoatDong" Type="Self.HoatDong" Multiplicity="1" />
+    <End Role="DangKyHoatDong" Type="Self.DangKyHoatDong" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HoatDong">
+        <PropertyRef Name="HoatDongId" />
+      </Principal>
+      <Dependent Role="DangKyHoatDong">
+        <PropertyRef Name="HoatDongId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__HoatDong__PhongC__4BAC3F29">
+    <End Role="PhongCTSV" Type="Self.PhongCTSV" Multiplicity="1" />
+    <End Role="HoatDong" Type="Self.HoatDong" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="PhongCTSV">
+        <PropertyRef Name="PhongCTSVId" />
+      </Principal>
+      <Dependent Role="HoatDong">
+        <PropertyRef Name="PhongCTSVId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="QLDRLModel1StoreContainer">
+    <EntitySet Name="DangKyHoatDong" EntityType="Self.DangKyHoatDong" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="HoatDong" EntityType="Self.HoatDong" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="PhongCTSV" EntityType="Self.PhongCTSV" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK__DangKyHoa__HoatD__5BE2A6F2" Association="Self.FK__DangKyHoa__HoatD__5BE2A6F2">
+      <End Role="HoatDong" EntitySet="HoatDong" />
+      <End Role="DangKyHoatDong" EntitySet="DangKyHoatDong" />
+    </AssociationSet>
+    <AssociationSet Name="FK__HoatDong__PhongC__4BAC3F29" Association="Self.FK__HoatDong__PhongC__4BAC3F29">
+      <End Role="PhongCTSV" EntitySet="PhongCTSV" />
+      <End Role="HoatDong" EntitySet="HoatDong" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

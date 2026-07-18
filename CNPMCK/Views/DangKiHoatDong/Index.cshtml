@@ -1,0 +1,55 @@
+﻿@model IEnumerable<CNPMCK.Models.ViewModels.HoatDongSinhVienVM>
+@{
+    Layout = "~/Views/Shared/_LayoutSinhVien.cshtml";
+}
+
+<h2 class="mb-4 text-primary fw-bold">
+    <i class="bi bi-list-check me-2"></i> Hoạt động đang mở đăng ký
+</h2>
+
+<table class="table table-hover table-bordered shadow">
+    <thead class="table-dark">
+        <tr>
+            <th><i class="bi bi-star me-1"></i> Tên</th>
+            <th><i class="bi bi-calendar-range me-1"></i> Thời gian</th>
+            <th><i class="bi bi-award me-1"></i> Điểm</th>
+            <th><i class="bi bi-info-circle me-1"></i> Trạng thái</th>
+            <th><i class="bi bi-eye me-1"></i> Chi tiết</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td class="fw-bold">@item.Ten</td>
+                <td>
+                    <span class="badge bg-info text-dark">
+                        @item.NgayBatDau.ToString("dd/MM/yyyy")
+                        -
+                        @item.NgayKetThuc.ToString("dd/MM/yyyy")
+                    </span>
+                </td>
+                <td>
+                    <span class="badge bg-success">@item.DiemToiDa</span>
+                </td>
+                <td>
+                    @if (item.DaDangKy)
+                    {
+                        <span class="badge bg-primary"><i class="bi bi-check-circle"></i> Đã đăng ký</span>
+                    }
+                    else if (!item.ConHanDangKy || !item.ConCho)
+                    {
+                        <span class="badge bg-danger"><i class="bi bi-x-circle"></i> Không thể đăng ký</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-warning text-dark"><i class="bi bi-hourglass-split"></i> Chưa đăng ký</span>
+                    }
+                </td>
+                <td>
+                    @Html.ActionLink("Xem chi tiết", "Details", new { id = item.HoatDongId }, new { @class = "btn btn-outline-primary btn-sm" })
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

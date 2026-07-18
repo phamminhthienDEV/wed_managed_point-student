@@ -1,0 +1,66 @@
+﻿@model List<CNPMCK.Models.ViewModels.HoatDongDuocPhanCongVM>
+@{
+    Layout = "~/Views/Shared/_LayoutGiamSat.cshtml";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg">
+        <div class="card-header bg-success text-white">
+            <h3 class="mb-0">📌 Hoạt động được phân công</h3>
+        </div>
+        <div class="card-body">
+            <table class="table table-hover table-striped align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Tên hoạt động</th>
+                        <th>Số SV</th>
+                        <th>Đã chấm</th>
+                        <th class="text-center">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>
+                                <span class="fw-bold text-primary">@item.TenHoatDong</span>
+                            </td>
+                            <td>
+                                👥 @item.TongSinhVien
+                            </td>
+                            <td>
+                                ✅ @item.SoDaCham
+                            </td>
+                            <td class="text-center">
+                                @Html.ActionLink("🔎 Đánh giá", "DanhSachSinhVien",
+                                    new { hoatDongId = item.HoatDongId },
+                                    new { @class = "btn btn-outline-primary btn-sm px-3" })
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<style>
+    .card {
+        border-radius: 12px;
+    }
+
+    .table-hover tbody tr:hover {
+        background-color: #f1f9f6;
+        transition: background-color 0.3s ease;
+    }
+
+    .btn-outline-primary {
+        transition: all 0.3s ease;
+    }
+
+        .btn-outline-primary:hover {
+            background-color: #0d6efd;
+            color: #fff;
+            transform: scale(1.05);
+        }
+</style>

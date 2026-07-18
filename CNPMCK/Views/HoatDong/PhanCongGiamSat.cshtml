@@ -1,0 +1,27 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutCTSV.cshtml";
+    var hd = ViewBag.HoatDong as CNPMCK.Models.HoatDong;
+}
+
+<h3>Phân công người giám sát</h3>
+
+<p>
+    <b>Hoạt động:</b> @hd.Ten
+</p>
+
+@using (Html.BeginForm())
+{
+    @Html.Hidden("HoatDongId", hd.HoatDongId)
+
+    <div class="form-group">
+        <label>Người giám sát</label>
+        @Html.DropDownList(
+            "NguoiGiamSatId",
+            (List<SelectListItem>)ViewBag.NguoiGiamSats,
+            "-- Chọn người giám sát --",
+            new { @class = "form-control", required = "required" }
+        )
+    </div>
+
+    <button type="submit" class="btn btn-success">Gán giám sát</button>
+}

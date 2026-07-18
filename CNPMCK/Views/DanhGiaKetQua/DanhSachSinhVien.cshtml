@@ -1,0 +1,137 @@
+﻿@model CNPMCK.Models.ViewModels.DanhSachDanhGiaVM
+@{
+    Layout = "~/Views/Shared/_LayoutGiamSat.cshtml";
+}
+
+<div class="container mt-4">
+
+    <!-- 🔔 THÔNG BÁO -->
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show">
+            @TempData["Success"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show">
+            @TempData["Error"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <div class="card shadow-lg">
+        <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+            <h3 class="mb-0">📊 Đánh giá sinh viên</h3>
+            <div>
+                <button id="filterChuaCham" class="btn btn-warning btn-sm me-2">
+                    ⏳ Chưa chấm
+                </button>
+                <button id="filterTatCa" class="btn btn-secondary btn-sm">
+                    📋 Tất cả
+                </button>
+            </div>
+        </div>
+
+        <div class="card-body">
+            <h5 class="text-secondary mb-3">
+                📌 Hoạt động: <strong>@Model.TenHoatDong</strong>
+            </h5>
+
+            <table class="table table-hover table-bordered align-middle" id="bangDanhGia">
+                <thead class="table-dark text-center">
+                    <tr>
+                        <th>MSSV</th>
+                        <th>Họ tên</th>
+                        <th style="width:120px">Điểm</th>
+                        <th>Nhận xét</th>
+                        <th style="width:120px">Thao tác</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    @for (int i = 0; i < Model.DanhSachSinhVien.Count; i++)
+                    {
+                        var sv = Model.DanhSachSinhVien[i];
+                        bool daCham = sv.DiemDat != null;
+
+                        using (Html.BeginForm("LuuDanhGia", "DanhGiaKetQua", FormMethod.Post))
+                        {
+                            <tr class="@(daCham ? "da-cham" : "chua-cham")">
+                                <td class="fw-bold">@sv.MSSV</td>
+                                <td>@sv.HoTen</td>
+
+                                <td>
+                                    <input type="number"
+                                           name="DiemDat"
+                                           value="@sv.DiemDat"
+                                           min="0"
+                                           max="@Model.DiemToiDa"
+                                           step="0.5"
+                                           class="form-control text-center"
+                                           @(sv.TrangThai == "Đã duyệt" ? "disabled" : "") />
+                                </td>
+
+                                <td>
+                                    <input type="text"
+                                           name="NhanXet"
+                                           value="@sv.NhanXet"
+                                           class="form-control"
+                                           placeholder="Nhận xét..."
+                                           @(sv.TrangThai == "Đã duyệt" ? "disabled" : "") />
+                                </td>
+
+                                <td class="text-center">
+                                    <input type="hidden" name="SinhVienId" value="@sv.SinhVienId" />
+                                    <input type="hidden" name="HoatDongId" value="@Model.HoatDongId" />
+
+                                    @if (sv.TrangThai == "Đã duyệt")
+                                    {
+                                        <span class="badge bg-success">✔ Đã duyệt</span>
+                                    }
+                                    else
+                                    {
+                                        <button type="submit" class="btn btn-success btn-sm">
+                                            💾 Lưu
+                                        </button>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // 🔎 Lọc sinh viên chưa chấm
+        $("#filterChuaCham").click(function () {
+            $("#bangDanhGia tbody tr").hide();
+            $("#bangDanhGia tbody tr.chua-cham").fadeIn();
+        });
+
+        // 📋 Hiện tất cả
+        $("#filterTatCa").click(function () {
+            $("#bangDanhGia tbody tr").fadeIn();
+        });
+    </script>
+}
+
+<style>
+    .da-cham {
+        background-color: #f8f9fa;
+    }
+
+    .chua-cham {
+        background-color: #fff3cd;
+    }
+
+    input[disabled] {
+        background-color: #e9ecef;
+        cursor: not-allowed;
+    }
+</style>

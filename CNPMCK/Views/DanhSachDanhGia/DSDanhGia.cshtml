@@ -1,0 +1,104 @@
+﻿@model List<CNPMCK.Models.ViewModels.DuyetKetQuaVM>
+@{
+    Layout = "~/Views/Shared/_LayoutCTSV.cshtml";
+    var hd = ViewBag.HoatDong as CNPMCK.Models.HoatDong;
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg">
+        <div class="card-header bg-primary text-white">
+            <h3 class="mb-0">📌 Hoạt động: @hd.Ten</h3>
+        </div>
+        <div class="card-body">
+            <p class="mb-3">
+                ⚡ Trạng thái:
+                @if (hd.TrangThai == "Mở đăng ký")
+                {
+                    <span class="badge bg-success">🟢 @hd.TrangThai</span>
+                }
+                else if (hd.TrangThai == "Đóng đăng ký")
+                {
+                    <span class="badge bg-warning text-dark">🟡 @hd.TrangThai</span>
+                }
+                else
+                {
+                    <span class="badge bg-secondary">🔴 @hd.TrangThai</span>
+                }
+            </p>
+
+            <table class="table table-bordered table-hover align-middle shadow-sm">
+                <thead class="table-info">
+                    <tr>
+                        <th>MSSV</th>
+                        <th>Sinh viên</th>
+                        <th>Giám sát</th>
+                        <th>Email</th>
+                        <th>Điểm</th>
+                        <th class="text-center">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
+                        foreach (var item in Model)
+                        {
+                            <tr>
+                                <td class="fw-bold">@item.MSSV</td>
+                                <td>@item.TenSinhVien</td>
+                                <td>@item.TenNguoiGiamSat</td>
+                                <td>@item.EmailNguoiGiamSat</td>
+                                <td>
+                                    <span class="badge bg-light text-dark px-3 py-2">
+                                        ⭐ @item.DiemDat
+                                    </span>
+                                </td>
+                                <td class="text-center">
+                                    @using (Html.BeginForm("DuyetKetQua", "DanhSachDanhGia", FormMethod.Post))
+                                    {
+                                        @Html.Hidden("ketQuaId", item.KetQuaId)
+                                        @Html.Hidden("hoatDongId", item.HoatDongId)
+                                        <button type="submit" class="btn btn-success btn-sm px-3">
+                                            ✔ Duyệt
+                                        </button>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="6" class="text-center text-muted">
+                                🚫 Chưa có kết quả để duyệt
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<style>
+    .card {
+        border-radius: 15px;
+    }
+
+    .table-hover tbody tr:hover {
+        background-color: #f9f9f9;
+        transition: background-color 0.3s ease;
+    }
+
+    .btn {
+        transition: all 0.3s ease;
+    }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+    .badge {
+        font-size: 0.9rem;
+        border-radius: 8px;
+    }
+</style>

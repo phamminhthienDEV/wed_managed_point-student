@@ -1,0 +1,168 @@
+﻿@model List<CNPMCK.Models.ViewModels.SinhVienGSItem>
+
+@{
+    Layout = "~/Views/Shared/_LayoutGiamSat.cshtml";
+    var hd = ViewBag.HoatDong;
+    ViewBag.Title = "Danh sách sinh viên tham gia";
+}
+
+<style>
+    body {
+        background-color: #f4f7f6;
+    }
+
+    .page-header {
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+        margin-bottom: 25px;
+        border-left: 5px solid #4e73df;
+    }
+
+    .table-container {
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        overflow: hidden;
+    }
+
+    .table thead {
+        background-color: #f8f9fc;
+    }
+
+        .table thead th {
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 0.5px;
+            color: #4e73df;
+            border-bottom: none;
+        }
+
+    .badge-status {
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.75rem;
+        display: inline-block;
+    }
+
+    .bg-pending {
+        background-color: #fff4e5;
+        color: #ff9800;
+        border: 1px solid #ffe0b2;
+    }
+
+    .bg-approved {
+        background-color: #e8f5e9;
+        color: #2e7d32;
+        border: 1px solid #c8e6c9;
+    }
+
+    .btn-action {
+        border-radius: 8px;
+        font-weight: 600;
+        transition: all 0.2s;
+    }
+
+        .btn-action:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+
+    .student-name {
+        font-weight: 600;
+        color: #2d3436;
+    }
+
+    .mssv-tag {
+        font-family: 'Courier New', Courier, monospace;
+        color: #636e72;
+        font-weight: bold;
+    }
+</style>
+
+<div class="container-fluid py-4">
+    <!-- NÚT QUAY LẠI -->
+    <div class="mb-3">
+        <a href="@Url.Action("Index","GiamSat")" class="btn btn-link text-decoration-none p-0 text-muted">
+            <i class="fas fa-chevron-left"></i> Quay lại Dashboard
+        </a>
+    </div>
+
+    <!-- THÔNG TIN HOẠT ĐỘNG -->
+    <div class="page-header d-flex justify-content-between align-items-center">
+        <div>
+            <h3 class="font-weight-bold mb-1 text-dark">
+                <i class="fas fa-users text-primary mr-2"></i> Danh sách sinh viên tham gia
+            </h3>
+            @if (hd != null)
+            {
+                <p class="mb-0 text-muted">
+                    <span class="mr-3"><i class="fas fa-thumbtack"></i> <strong>Hoạt động:</strong> @hd.Ten</span>
+                    <span><i class="far fa-calendar-alt"></i> <strong>Thời gian:</strong> @hd.NgayBatDau.ToString("dd/MM/yyyy") - @hd.NgayKetThuc.ToString("dd/MM/yyyy")</span>
+                </p>
+            }
+        </div>
+        <div class="text-right">
+            <span class="badge badge-primary px-3 py-2">Tổng số: @Model.Count sinh viên</span>
+        </div>
+    </div>
+
+    <!-- BẢNG DANH SÁCH -->
+    <div class="table-container">
+        <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0">
+                <thead>
+                    <tr>
+                        <th class="text-center" width="150">MSSV</th>
+                        <th>Họ và tên</th>
+                        <th>Lớp</th>
+                        <th class="text-center">Trạng thái chấm</th>
+
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var sv in Model)
+                    {
+                        <tr>
+                            <td class="text-center">
+                                <span class="mssv-tag">@sv.MSSV</span>
+                            </td>
+                            <td>
+                                <div class="student-name">@sv.HoTen</div>
+                            </td>
+                            <td>
+                                <span class="text-muted"><i class="fas fa-graduation-cap small"></i> @sv.Lop</span>
+                            </td>
+                            <td class="text-center">
+                                @if (sv.TrangThaiCham == "Đã duyệt")
+                                {
+                                    <span class="badge-status bg-approved">
+                                        <i class="fas fa-check-circle mr-1"></i> Đã duyệt
+                                    </span>
+                                }
+                                else
+                                {
+                                    <span class="badge-status bg-pending">
+                                        <i class="fas fa-clock mr-1"></i> Chưa chấm
+                                    </span>
+                                }
+                            </td>
+                            <td class="text-right px-4">
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- FOOTER INFO -->
+    <div class="mt-4 text-center">
+
+    </div>
+</div>
+
+<!-- Đảm bảo FontAwesome đã được nạp (Nếu Layout chưa có) -->
+

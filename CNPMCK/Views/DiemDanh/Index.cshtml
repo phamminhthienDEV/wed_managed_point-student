@@ -1,0 +1,90 @@
+﻿@model CNPMCK.Models.ViewModels.DiemDanhHoatDongVM
+@{
+    Layout = "~/Views/Shared/_LayoutGiamSat.cshtml";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg">
+        <div class="card-header bg-success text-white">
+            <h3 class="mb-0">📋 @Model.TenHoatDong – Điểm danh sinh viên</h3>
+        </div>
+
+        <div class="card-body">
+
+            @if (TempData["ThongBao"] != null)
+            {
+                <div class="alert alert-success">
+                    @TempData["ThongBao"]
+                </div>
+            }
+
+            @using (Html.BeginForm("LuuDiemDanh", "DiemDanh", FormMethod.Post))
+            {
+                @Html.AntiForgeryToken()
+                @Html.HiddenFor(m => m.HoatDongId)
+
+                <table class="table table-bordered table-hover align-middle mt-3">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>#</th>
+                            <th>Ảnh</th>
+                            <th>MSSV</th>
+                            <th>Họ tên</th>
+                            <th>Lớp</th>
+                            <th class="text-center">Điểm danh</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        @for (int i = 0; i < Model.DanhSachSinhVien.Count; i++)
+                        {
+                            <tr>
+                                @Html.HiddenFor(m => m.DanhSachSinhVien[i].DangKyId)
+
+                                <td class="text-center fw-bold">@(i + 1)</td>
+
+                                <!-- ẢNH SINH VIÊN -->
+                                <td class="text-center">
+                                    @{
+                                        string imgPath = "/img/no-avatar.jpg";
+
+                                        if (!string.IsNullOrEmpty(Model.DanhSachSinhVien[i].AnhDaiDien))
+                                        {
+                                            imgPath = "/img/" + Model.DanhSachSinhVien[i].AnhDaiDien;
+                                        }
+                                    }
+
+                                    <img src="@imgPath"
+                                         width="45"
+                                         height="45"
+                                         class="rounded-circle shadow-sm"
+                                         style="object-fit:cover" />
+                                </td>
+
+
+                                <td class="fw-bold">@Model.DanhSachSinhVien[i].MSSV</td>
+                                <td>@Model.DanhSachSinhVien[i].HoTen</td>
+                                <td>@Model.DanhSachSinhVien[i].Lop</td>
+
+                                <td class="text-center">
+                                    @Html.CheckBoxFor(
+                                        m => m.DanhSachSinhVien[i].DaDiemDanh,
+                                        new { @class = "form-check-input" }
+                                    )
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+
+                <div class="text-end mt-3">
+                    <button type="submit" class="btn btn-success px-4">
+                        💾 Hoàn tất điểm danh
+                    </button>
+                    @Html.ActionLink("⬅️ Quay lại", "Index", null,
+                        new { @class = "btn btn-secondary px-4 ms-2" })
+                </div>
+            }
+        </div>
+    </div>
+</div>

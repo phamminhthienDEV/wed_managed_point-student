@@ -1,0 +1,116 @@
+﻿@model List<CNPMCK.Models.ViewModels.PhanHoiCTSVVM>
+
+@{
+    Layout = "~/Views/Shared/_LayoutCTSV.cshtml";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg">
+        <div class="card-header bg-info text-white">
+            <h3 class="mb-0">📨 Phản hồi sinh viên</h3>
+        </div>
+        <div class="card-body">
+            <!-- Bộ lọc -->
+            @using (Html.BeginForm("DanhSachPhanHoi", "NhanPhanHoi", FormMethod.Get))
+            {
+                <div class="row mb-3">
+                    <div class="col-md-4">
+                        @Html.DropDownList(
+                            "hoatDongId",
+                            ViewBag.HoatDongList as SelectList,
+                            "-- Tất cả hoạt động --",
+                            new { @class = "form-select shadow-sm" }
+                        )
+                    </div>
+
+                    <div class="col-md-2">
+                        <input type="number" name="hocKy" class="form-control shadow-sm"
+                               placeholder="Học kỳ" value="@ViewBag.HocKy" />
+                    </div>
+
+                    <div class="col-md-3">
+                        <input type="text" name="namHoc" class="form-control shadow-sm"
+                               placeholder="Năm học (VD: 2024-2025)"
+                               value="@ViewBag.NamHoc" />
+                    </div>
+
+                    <div class="col-md-3">
+                        <button class="btn btn-primary px-4">🔎 Lọc</button>
+                        <a href="@Url.Action("DanhSachPhanHoi")" class="btn btn-secondary px-4">🔄 Reset</a>
+                    </div>
+                </div>
+            }
+
+            <!-- Bảng phản hồi -->
+            <table class="table table-bordered table-hover align-middle shadow-sm">
+                <thead class="table-dark">
+                    <tr>
+                        <th>MSSV</th>
+                        <th>Họ tên</th>
+                        <th>Lớp</th>
+                        <th>Hoạt động</th>
+                        <th>Học kỳ</th>
+                        <th>Năm học</th>
+                        <th>Ngày gửi</th>
+                        <th>Nội dung</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
+                        foreach (var item in Model)
+                        {
+                            <tr>
+                                <td class="fw-bold">@item.MSSV</td>
+                                <td>@item.HoTenSinhVien</td>
+                                <td>@item.TenLop</td>
+                                <td>@item.TenHoatDong</td>
+                                <td>📖 @item.HocKy</td>
+                                <td>📅 @item.NamHoc</td>
+                                <td>⏰ @(item.NgayGui?.ToString("dd/MM/yyyy"))</td>
+                                <td style="max-width:300px">
+                                    <span class="text-truncate d-inline-block" style="max-width:280px;" title="@item.NoiDung">
+                                        💬 @item.NoiDung
+                                    </span>
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="8" class="text-center text-muted">
+                                🚫 Không có phản hồi nào
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<style>
+    .card {
+        border-radius: 15px;
+    }
+
+    .table-hover tbody tr:hover {
+        background-color: #f9f9f9;
+        transition: background-color 0.3s ease;
+    }
+
+    .btn {
+        transition: all 0.3s ease;
+    }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+    .text-truncate {
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+    }
+</style>

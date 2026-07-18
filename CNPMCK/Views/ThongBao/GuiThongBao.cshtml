@@ -1,0 +1,84 @@
+﻿@model CNPMCK.Models.ViewModels.GuiThongBaoVM
+@{ Layout = "~/Views/Shared/_LayoutCTSV.cshtml"; }
+
+<div class="container mt-4">
+    <div class="card shadow-lg">
+        <div class="card-header bg-warning text-dark">
+            <h3 class="mb-0">📢 Gửi thông báo (CTSV)</h3>
+        </div>
+        <div class="card-body">
+            @using (Html.BeginForm())
+            {
+                @Html.AntiForgeryToken()
+
+                <!-- TIÊU ĐỀ -->
+                <div class="mb-3">
+                    @Html.Label("Tiêu đề", new { @class = "form-label fw-bold" })
+                    @Html.TextBoxFor(m => m.TieuDe, new { @class = "form-control", required = "required", placeholder = "Nhập tiêu đề thông báo" })
+                    @Html.ValidationMessageFor(m => m.TieuDe, "", new { @class = "text-danger" })
+                </div>
+
+                <!-- NỘI DUNG -->
+                <div class="mb-3">
+                    @Html.Label("Nội dung", new { @class = "form-label fw-bold" })
+                    @Html.TextAreaFor(m => m.NoiDung, new { @class = "form-control", rows = 5, placeholder = "Nhập nội dung thông báo..." })
+                    @Html.ValidationMessageFor(m => m.NoiDung, "", new { @class = "text-danger" })
+                </div>
+
+                <hr />
+                <!-- NGƯỜI NHẬN -->
+                <label class="fw-bold mb-2">👥 Gửi cho:</label>
+                <div class="form-check">
+                    @Html.CheckBoxFor(m => m.GuiSinhVien, new { @class = "form-check-input" })
+                    <label class="form-check-label">Sinh viên</label>
+                </div>
+                <div class="form-check">
+                    @Html.CheckBoxFor(m => m.GuiCoVan, new { @class = "form-check-input" })
+                    <label class="form-check-label">Cố vấn học tập</label>
+                </div>
+                <div class="form-check">
+                    @Html.CheckBoxFor(m => m.GuiGiamSat, new { @class = "form-check-input" })
+                    <label class="form-check-label">Người giám sát</label>
+                </div>
+
+                <!-- BUTTON -->
+                <div class="mt-4">
+                    <button class="btn btn-primary px-4">📨 Gửi thông báo</button>
+                    @Html.ActionLink("⬅️ Quay lại", "Index", null, new { @class = "btn btn-secondary px-4 ms-2" })
+                </div>
+            }
+        </div>
+    </div>
+
+    <!-- THÔNG BÁO KẾT QUẢ -->
+    @if (TempData["msg"] != null)
+    {
+        <div class="alert alert-success mt-3">
+            ✅ @TempData["msg"]
+        </div>
+    }
+</div>
+
+<style>
+    .card {
+        border-radius: 15px;
+    }
+
+    .form-control {
+        border-radius: 10px;
+        transition: all 0.3s ease;
+    }
+
+        .form-control:focus {
+            border-color: #ffc107;
+            box-shadow: 0 0 8px rgba(255,193,7,0.4);
+        }
+
+    .btn {
+        transition: all 0.3s ease;
+    }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+</style>

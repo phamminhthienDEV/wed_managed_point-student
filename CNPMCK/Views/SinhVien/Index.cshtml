@@ -1,0 +1,173 @@
+﻿@model CNPMCK.Models.ViewModels.SinhVienDashboardVM
+@{
+    Layout = "~/Views/Shared/_LayoutSinhVien.cshtml";
+}
+
+<h2 class="mb-4 text-primary fw-bold">
+    <i class="bi bi-speedometer2 me-2"></i> Thông tin hoạt động rèn luyện
+</h2>
+
+<!-- ===================== -->
+<!-- BỘ LỌC HỌC KỲ -->
+<!-- ===================== -->
+<form method="get" class="mb-4 d-flex align-items-center">
+    <label class="me-2 fw-bold"><i class="bi bi-calendar-event"></i> Học kỳ:</label>
+    <select name="hocKy" class="form-select w-auto">
+        <option value="1" @(Model.HocKy == 1 ? "selected" : "")>HK 1</option>
+        <option value="2" @(Model.HocKy == 2 ? "selected" : "")>HK 2</option>
+        <option value="3" @(Model.HocKy == 3 ? "selected" : "")>HK Hè</option>
+    </select>
+
+    <label class="ms-3 me-2 fw-bold"><i class="bi bi-book"></i> Năm học:</label>
+    <input name="namHoc" value="@Model.NamHoc" class="form-control w-auto" />
+
+    <button type="submit" class="btn btn-primary ms-3">
+        <i class="bi bi-search"></i> Xem
+    </button>
+</form>
+
+<hr />
+
+<!-- ===================== -->
+<!-- THÔNG TIN CÁ NHÂN -->
+<!-- ===================== -->
+<div class="card shadow mb-4 p-3">
+    <h4 class="text-info"><i class="bi bi-person-circle me-2"></i> Thông tin cá nhân</h4>
+    <div class="d-flex align-items-center">
+        <img src="@Url.Content(Model.Anh != null
+                    ? "~/img/" + Model.Anh
+                    : "~/img/default-avatar.png")"
+             width="120"
+             class="me-3 rounded-circle border border-3 border-primary" />
+
+        <div>
+            <p><b>MSSV:</b> <span class="badge bg-secondary">@Model.MSSV</span></p>
+            <p><b>Họ tên:</b> @Model.HoTen</p>
+            <p><b>Lớp:</b> <span class="text-primary">@Model.TenLop</span></p>
+            <p><b>Email:</b> <a href="mailto:@Model.Email">@Model.Email</a></p>
+        </div>
+    </div>
+</div>
+<!-- ===================== -->
+<!-- THÔNG BÁO -->
+<!-- ===================== -->
+<div class="card shadow mb-4 p-3">
+    <h4 class="text-warning">
+        <i class="bi bi-bell-fill me-2"></i> Thông báo mới
+    </h4>
+
+    @if (Model.ThongBaos != null && Model.ThongBaos.Any())
+    {
+        <ul class="list-group list-group-flush mt-2">
+            @foreach (var tb in Model.ThongBaos)
+            {
+                <li class="list-group-item d-flex justify-content-between align-items-start
+                    @(tb.DaXem ? "" : "list-group-item-warning")">
+
+                    <div class="ms-2 me-auto">
+                        <div class="fw-bold">
+                            @tb.TieuDe
+                            @if (!tb.DaXem)
+                            {
+                                <span class="badge bg-danger ms-2">Mới</span>
+                            }
+                        </div>
+                        <small class="text-muted">
+                            @tb.NoiDung
+                        </small>
+                    </div>
+
+                    <small class="text-muted">
+                        @tb.NgayGui.ToString("dd/MM HH:mm")
+                    </small>
+                </li>
+            }
+        </ul>
+    }
+    else
+    {
+        <p class="text-muted">
+            <i class="bi bi-info-circle"></i> Không có thông báo nào.
+        </p>
+    }
+</div>
+
+<!-- ===================== -->
+<!-- ĐIỂM RÈN LUYỆN -->
+<!-- ===================== -->
+<div class="card shadow mb-4 p-3">
+    <h4 class="text-success"><i class="bi bi-award me-2"></i> Điểm rèn luyện HK @Model.HocKy - @Model.NamHoc</h4>
+
+    @if (Model.TongDiemRenLuyen != null)
+    {
+        <p><b>Tổng điểm:</b> <span class="badge bg-primary">@Model.TongDiemRenLuyen</span></p>
+        <p>
+            <b>Trạng thái:</b>
+            <span class="badge @(Model.TrangThaiRenLuyen == "Đạt" ? "bg-success" : "bg-danger")">
+                @Model.TrangThaiRenLuyen
+            </span>
+        </p>
+
+        <!-- Thanh tiến trình -->
+        <div class="progress mt-2" style="height: 20px;">
+            <div class="progress-bar @(Model.TongDiemRenLuyen >= 70 ? "bg-success" : "bg-warning")"
+                 role="progressbar"
+                 style="width:@Model.TongDiemRenLuyen">
+                @Model.TongDiemRenLuyen%
+            </div>
+        </div>
+    }
+    else
+    {
+        <p class="text-warning"><i class="bi bi-exclamation-triangle"></i> Chưa có điểm rèn luyện cho học kỳ này.</p>
+    }
+</div>
+
+<!-- ===================== -->
+<!-- THỐNG KÊ HOẠT ĐỘNG -->
+<!-- ===================== -->
+<div class="card shadow mb-4 p-3 text-center">
+    <h4 class="text-primary"><i class="bi bi-graph-up-arrow me-2"></i> Thống kê hoạt động</h4>
+    <h2 class="text-success fw-bold">@Model.SoHoatDongDaThamGia</h2>
+    <p>Hoạt động đã tham gia</p>
+</div>
+
+<!-- ===================== -->
+<!-- DANH SÁCH HOẠT ĐỘNG -->
+<!-- ===================== -->
+<div class="card shadow mb-4 p-3">
+    <h4 class="text-info"><i class="bi bi-list-check me-2"></i> Danh sách hoạt động (HK @Model.HocKy - @Model.NamHoc)</h4>
+
+    @if (Model.DanhSachHoatDong != null && Model.DanhSachHoatDong.Any())
+    {
+        <table class="table table-hover mt-2">
+            <thead class="table-primary">
+                <tr>
+                    <th><i class="bi bi-star"></i> Tên hoạt động</th>
+                    <th><i class="bi bi-calendar-range"></i> Thời gian</th>
+                    <th><i class="bi bi-check-circle"></i> Trạng thái</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var hd in Model.DanhSachHoatDong)
+                {
+                    <tr>
+                        <td>@hd.TenHoatDong</td>
+                        <td>
+                            @hd.NgayBatDau.ToString("dd/MM/yyyy")
+                            -
+                            @hd.NgayKetThuc.ToString("dd/MM/yyyy")
+                        </td>
+                        <td>
+                            <span class="badge bg-success">@hd.TrangThai</span>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <p class="text-muted"><i class="bi bi-info-circle"></i> Chưa tham gia hoạt động nào trong học kỳ này.</p>
+    }
+</div>

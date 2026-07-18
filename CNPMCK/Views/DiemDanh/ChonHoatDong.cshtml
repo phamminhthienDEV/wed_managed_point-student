@@ -1,0 +1,50 @@
+﻿@{
+    ViewBag.Title = "Chọn hoạt động điểm danh";
+    Layout = "~/Views/Shared/_LayoutGiamSat.cshtml";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg">
+        <div class="card-header bg-primary text-white">
+            <h3 class="mb-0">📋 Hoạt động được phân công</h3>
+        </div>
+        <div class="card-body">
+            @using (Html.BeginForm("Index", "DiemDanh", FormMethod.Get))
+            {
+                <div class="mb-3">
+                    <label class="form-label fw-bold">🎯 Chọn hoạt động</label>
+                    @Html.DropDownList(
+                        "hoatDongId",
+                        (SelectList)ViewBag.HoatDongId,
+                        "-- Chọn hoạt động --",
+                        new { @class = "form-select shadow-sm", required = "required" }
+                    )
+                </div>
+
+                <button type="submit" class="btn btn-success px-4">
+                    👉 Bắt đầu điểm danh
+                </button>
+                @Html.ActionLink("⬅️ Quay lại", "Index", "Home", null, new { @class = "btn btn-secondary px-4 ms-2" })
+            }
+        </div>
+    </div>
+</div>
+
+<style>
+    .card {
+        border-radius: 15px;
+    }
+
+    .form-select:focus {
+        border-color: #0d6efd;
+        box-shadow: 0 0 8px rgba(13,110,253,0.4);
+    }
+
+    .btn {
+        transition: all 0.3s ease;
+    }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+</style>

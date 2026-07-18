@@ -1,0 +1,636 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="QLDRLModel2.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="CoVanHocTap">
+    <Key>
+      <PropertyRef Name="CoVanHocTapId" />
+    </Key>
+    <Property Name="CoVanHocTapId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="HoTen" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="Email" Type="nvarchar" MaxLength="100" />
+    <Property Name="DienThoai" Type="nvarchar" MaxLength="15" />
+    <Property Name="Anh" Type="nvarchar" MaxLength="255" />
+  </EntityType>
+  <EntityType Name="DangKyHoatDong">
+    <Key>
+      <PropertyRef Name="DangKyId" />
+    </Key>
+    <Property Name="DangKyId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SinhVienId" Type="int" Nullable="false" />
+    <Property Name="HoatDongId" Type="int" Nullable="false" />
+    <Property Name="NgayDangKy" Type="datetime" />
+    <Property Name="TrangThai" Type="nvarchar" MaxLength="30" />
+  </EntityType>
+  <EntityType Name="DiaDiem">
+    <Key>
+      <PropertyRef Name="DiaDiemId" />
+    </Key>
+    <Property Name="DiaDiemId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TenDiaDiem" Type="nvarchar" MaxLength="150" Nullable="false" />
+    <Property Name="DiaChi" Type="nvarchar" MaxLength="250" />
+    <Property Name="GhiChu" Type="nvarchar" MaxLength="200" />
+    <Property Name="Anh" Type="nvarchar" MaxLength="255" />
+  </EntityType>
+  <EntityType Name="DiemRenLuyen">
+    <Key>
+      <PropertyRef Name="DiemRenLuyenId" />
+    </Key>
+    <Property Name="DiemRenLuyenId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SinhVienId" Type="int" Nullable="false" />
+    <Property Name="HocKy" Type="int" />
+    <Property Name="NamHoc" Type="nvarchar" MaxLength="20" Nullable="false" />
+    <Property Name="TongDiem" Type="decimal" Precision="5" Scale="2" />
+    <Property Name="TrangThai" Type="nvarchar" MaxLength="20" />
+    <Property Name="DaChot" Type="bit" />
+  </EntityType>
+  <EntityType Name="DonViToChuc">
+    <Key>
+      <PropertyRef Name="DonViToChucId" />
+    </Key>
+    <Property Name="DonViToChucId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TenDonVi" Type="nvarchar" MaxLength="150" Nullable="false" />
+    <Property Name="LoaiDonVi" Type="nvarchar" MaxLength="50" />
+    <Property Name="GhiChu" Type="nvarchar" MaxLength="200" />
+    <Property Name="TrangThai" Type="nvarchar" MaxLength="20" />
+    <Property Name="Logo" Type="nvarchar" MaxLength="255" />
+  </EntityType>
+  <EntityType Name="DonViToChucHoatDong">
+    <Key>
+      <PropertyRef Name="DonViToChucId" />
+      <PropertyRef Name="HoatDongId" />
+    </Key>
+    <Property Name="DonViToChucId" Type="int" Nullable="false" />
+    <Property Name="HoatDongId" Type="int" Nullable="false" />
+    <Property Name="VaiTro" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="GiamSatHoatDong">
+    <Key>
+      <PropertyRef Name="NguoiGiamSatId" />
+      <PropertyRef Name="HoatDongId" />
+    </Key>
+    <Property Name="NguoiGiamSatId" Type="int" Nullable="false" />
+    <Property Name="HoatDongId" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="HoatDong">
+    <Key>
+      <PropertyRef Name="HoatDongId" />
+    </Key>
+    <Property Name="HoatDongId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Ten" Type="nvarchar" MaxLength="150" Nullable="false" />
+    <Property Name="NoiDung" Type="nvarchar(max)" />
+    <Property Name="NgayBatDau" Type="datetime" Nullable="false" />
+    <Property Name="NgayKetThuc" Type="datetime" Nullable="false" />
+    <Property Name="DiemToiDa" Type="decimal" Precision="5" Scale="2" />
+    <Property Name="PhongCTSVId" Type="int" Nullable="false" />
+    <Property Name="DiaDiemId" Type="int" />
+    <Property Name="AnhPoster" Type="nvarchar" MaxLength="255" />
+    <Property Name="SoLuongToiThieu" Type="int" Nullable="false" />
+    <Property Name="SoLuongToiDa" Type="int" Nullable="false" />
+    <Property Name="TrangThai" Type="nvarchar" MaxLength="30" Nullable="false" />
+    <Property Name="HocKy" Type="int" Nullable="false" />
+    <Property Name="NamHoc" Type="nvarchar" MaxLength="20" Nullable="false" />
+    <Property Name="NgayMoDangKy" Type="datetime" Nullable="false" />
+    <Property Name="HanDangKy" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="KetQuaGiamSat">
+    <Key>
+      <PropertyRef Name="KetQuaId" />
+    </Key>
+    <Property Name="KetQuaId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SinhVienId" Type="int" Nullable="false" />
+    <Property Name="HoatDongId" Type="int" Nullable="false" />
+    <Property Name="NguoiGiamSatId" Type="int" Nullable="false" />
+    <Property Name="DiemDat" Type="decimal" Precision="5" Scale="2" />
+    <Property Name="TrangThai" Type="nvarchar" MaxLength="20" />
+    <Property Name="NhanXet" Type="nvarchar(max)" />
+    <Property Name="NgayCham" Type="datetime" />
+  </EntityType>
+  <EntityType Name="Lop">
+    <Key>
+      <PropertyRef Name="LopId" />
+    </Key>
+    <Property Name="LopId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Ten" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="CoVanHocTapId" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="NguoiGiamSat">
+    <Key>
+      <PropertyRef Name="NguoiGiamSatId" />
+    </Key>
+    <Property Name="NguoiGiamSatId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="HoTen" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="Email" Type="nvarchar" MaxLength="100" />
+    <Property Name="DienThoai" Type="nvarchar" MaxLength="15" />
+    <Property Name="Anh" Type="nvarchar" MaxLength="255" />
+  </EntityType>
+  <EntityType Name="PhanHoi">
+    <Key>
+      <PropertyRef Name="PhanHoiId" />
+    </Key>
+    <Property Name="PhanHoiId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SinhVienId" Type="int" Nullable="false" />
+    <Property Name="PhongCTSVId" Type="int" Nullable="false" />
+    <Property Name="NoiDung" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="NgayGui" Type="datetime" />
+    <Property Name="HoatDongId" Type="int" />
+  </EntityType>
+  <EntityType Name="PhongCTSV">
+    <Key>
+      <PropertyRef Name="PhongCTSVId" />
+    </Key>
+    <Property Name="PhongCTSVId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Ten" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="Email" Type="nvarchar" MaxLength="100" />
+    <Property Name="DienThoai" Type="nvarchar" MaxLength="15" />
+    <Property Name="Anh" Type="nvarchar" MaxLength="255" />
+  </EntityType>
+  <EntityType Name="SinhVien">
+    <Key>
+      <PropertyRef Name="SinhVienId" />
+    </Key>
+    <Property Name="SinhVienId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="HoTen" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="NgaySinh" Type="date" />
+    <Property Name="Email" Type="nvarchar" MaxLength="100" />
+    <Property Name="DienThoai" Type="nvarchar" MaxLength="15" />
+    <Property Name="LopId" Type="int" Nullable="false" />
+    <Property Name="Anh" Type="nvarchar" MaxLength="255" />
+    <Property Name="MSSV" Type="nvarchar" MaxLength="20" Nullable="false" />
+  </EntityType>
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="principal_id" Type="int" Nullable="false" />
+    <Property Name="diagram_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="version" Type="int" />
+    <Property Name="definition" Type="varbinary(max)" />
+  </EntityType>
+  <EntityType Name="TaiKhoan">
+    <Key>
+      <PropertyRef Name="TaiKhoanId" />
+    </Key>
+    <Property Name="TaiKhoanId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TenDangNhap" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="MatKhau" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="VaiTroId" Type="int" Nullable="false" />
+    <Property Name="SinhVienId" Type="int" />
+    <Property Name="CoVanHocTapId" Type="int" />
+    <Property Name="PhongCTSVId" Type="int" />
+    <Property Name="NguoiGiamSatId" Type="int" />
+  </EntityType>
+  <EntityType Name="ThongBao">
+    <Key>
+      <PropertyRef Name="ThongBaoId" />
+    </Key>
+    <Property Name="ThongBaoId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TieuDe" Type="nvarchar" MaxLength="150" Nullable="false" />
+    <Property Name="NoiDung" Type="nvarchar(max)" />
+    <Property Name="NgayGui" Type="datetime" />
+    <Property Name="PhongCTSVId" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="ThongBaoNguoiNhan">
+    <Key>
+      <PropertyRef Name="ThongBaoId" />
+      <PropertyRef Name="VaiTroId" />
+      <PropertyRef Name="DoiTuongId" />
+    </Key>
+    <Property Name="ThongBaoId" Type="int" Nullable="false" />
+    <Property Name="VaiTroId" Type="int" Nullable="false" />
+    <Property Name="DoiTuongId" Type="int" Nullable="false" />
+    <Property Name="DaXem" Type="bit" />
+    <Property Name="NgayXem" Type="datetime" />
+  </EntityType>
+  <EntityType Name="VaiTro">
+    <Key>
+      <PropertyRef Name="VaiTroId" />
+    </Key>
+    <Property Name="VaiTroId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TenVaiTro" Type="nvarchar" MaxLength="30" Nullable="false" />
+  </EntityType>
+  <Association Name="FK__DangKyHoa__HoatD__5BE2A6F2">
+    <End Role="HoatDong" Type="Self.HoatDong" Multiplicity="1" />
+    <End Role="DangKyHoatDong" Type="Self.DangKyHoatDong" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HoatDong">
+        <PropertyRef Name="HoatDongId" />
+      </Principal>
+      <Dependent Role="DangKyHoatDong">
+        <PropertyRef Name="HoatDongId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__DangKyHoa__SinhV__5AEE82B9">
+    <End Role="SinhVien" Type="Self.SinhVien" Multiplicity="1" />
+    <End Role="DangKyHoatDong" Type="Self.DangKyHoatDong" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SinhVien">
+        <PropertyRef Name="SinhVienId" />
+      </Principal>
+      <Dependent Role="DangKyHoatDong">
+        <PropertyRef Name="SinhVienId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__DiemRenLu__SinhV__74AE54BC">
+    <End Role="SinhVien" Type="Self.SinhVien" Multiplicity="1" />
+    <End Role="DiemRenLuyen" Type="Self.DiemRenLuyen" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SinhVien">
+        <PropertyRef Name="SinhVienId" />
+      </Principal>
+      <Dependent Role="DiemRenLuyen">
+        <PropertyRef Name="SinhVienId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__DonViToCh__DonVi__151B244E">
+    <End Role="DonViToChuc" Type="Self.DonViToChuc" Multiplicity="1" />
+    <End Role="DonViToChucHoatDong" Type="Self.DonViToChucHoatDong" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DonViToChuc">
+        <PropertyRef Name="DonViToChucId" />
+      </Principal>
+      <Dependent Role="DonViToChucHoatDong">
+        <PropertyRef Name="DonViToChucId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__DonViToCh__HoatD__160F4887">
+    <End Role="HoatDong" Type="Self.HoatDong" Multiplicity="1" />
+    <End Role="DonViToChucHoatDong" Type="Self.DonViToChucHoatDong" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HoatDong">
+        <PropertyRef Name="HoatDongId" />
+      </Principal>
+      <Dependent Role="DonViToChucHoatDong">
+        <PropertyRef Name="HoatDongId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__GiamSatHo__HoatD__6383C8BA">
+    <End Role="HoatDong" Type="Self.HoatDong" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="GiamSatHoatDong" Type="Self.GiamSatHoatDong" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HoatDong">
+        <PropertyRef Name="HoatDongId" />
+      </Principal>
+      <Dependent Role="GiamSatHoatDong">
+        <PropertyRef Name="HoatDongId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__GiamSatHo__Nguoi__628FA481">
+    <End Role="NguoiGiamSat" Type="Self.NguoiGiamSat" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="GiamSatHoatDong" Type="Self.GiamSatHoatDong" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="NguoiGiamSat">
+        <PropertyRef Name="NguoiGiamSatId" />
+      </Principal>
+      <Dependent Role="GiamSatHoatDong">
+        <PropertyRef Name="NguoiGiamSatId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__HoatDong__DiaDie__18EBB532">
+    <End Role="DiaDiem" Type="Self.DiaDiem" Multiplicity="0..1" />
+    <End Role="HoatDong" Type="Self.HoatDong" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DiaDiem">
+        <PropertyRef Name="DiaDiemId" />
+      </Principal>
+      <Dependent Role="HoatDong">
+        <PropertyRef Name="DiaDiemId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__HoatDong__PhongC__4BAC3F29">
+    <End Role="PhongCTSV" Type="Self.PhongCTSV" Multiplicity="1" />
+    <End Role="HoatDong" Type="Self.HoatDong" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="PhongCTSV">
+        <PropertyRef Name="PhongCTSVId" />
+      </Principal>
+      <Dependent Role="HoatDong">
+        <PropertyRef Name="PhongCTSVId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__KetQuaGia__HoatD__6C190EBB">
+    <End Role="HoatDong" Type="Self.HoatDong" Multiplicity="1" />
+    <End Role="KetQuaGiamSat" Type="Self.KetQuaGiamSat" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HoatDong">
+        <PropertyRef Name="HoatDongId" />
+      </Principal>
+      <Dependent Role="KetQuaGiamSat">
+        <PropertyRef Name="HoatDongId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__KetQuaGia__Nguoi__6D0D32F4">
+    <End Role="NguoiGiamSat" Type="Self.NguoiGiamSat" Multiplicity="1" />
+    <End Role="KetQuaGiamSat" Type="Self.KetQuaGiamSat" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="NguoiGiamSat">
+        <PropertyRef Name="NguoiGiamSatId" />
+      </Principal>
+      <Dependent Role="KetQuaGiamSat">
+        <PropertyRef Name="NguoiGiamSatId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__KetQuaGia__SinhV__6B24EA82">
+    <End Role="SinhVien" Type="Self.SinhVien" Multiplicity="1" />
+    <End Role="KetQuaGiamSat" Type="Self.KetQuaGiamSat" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SinhVien">
+        <PropertyRef Name="SinhVienId" />
+      </Principal>
+      <Dependent Role="KetQuaGiamSat">
+        <PropertyRef Name="SinhVienId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Lop__CoVanHocTap__4222D4EF">
+    <End Role="CoVanHocTap" Type="Self.CoVanHocTap" Multiplicity="1" />
+    <End Role="Lop" Type="Self.Lop" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CoVanHocTap">
+        <PropertyRef Name="CoVanHocTapId" />
+      </Principal>
+      <Dependent Role="Lop">
+        <PropertyRef Name="CoVanHocTapId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__PhanHoi__HoatDon__19DFD96B">
+    <End Role="HoatDong" Type="Self.HoatDong" Multiplicity="0..1" />
+    <End Role="PhanHoi" Type="Self.PhanHoi" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HoatDong">
+        <PropertyRef Name="HoatDongId" />
+      </Principal>
+      <Dependent Role="PhanHoi">
+        <PropertyRef Name="HoatDongId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__PhanHoi__PhongCT__797309D9">
+    <End Role="PhongCTSV" Type="Self.PhongCTSV" Multiplicity="1" />
+    <End Role="PhanHoi" Type="Self.PhanHoi" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="PhongCTSV">
+        <PropertyRef Name="PhongCTSVId" />
+      </Principal>
+      <Dependent Role="PhanHoi">
+        <PropertyRef Name="PhongCTSVId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__PhanHoi__SinhVie__787EE5A0">
+    <End Role="SinhVien" Type="Self.SinhVien" Multiplicity="1" />
+    <End Role="PhanHoi" Type="Self.PhanHoi" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SinhVien">
+        <PropertyRef Name="SinhVienId" />
+      </Principal>
+      <Dependent Role="PhanHoi">
+        <PropertyRef Name="SinhVienId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__SinhVien__LopId__47DBAE45">
+    <End Role="Lop" Type="Self.Lop" Multiplicity="1" />
+    <End Role="SinhVien" Type="Self.SinhVien" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Lop">
+        <PropertyRef Name="LopId" />
+      </Principal>
+      <Dependent Role="SinhVien">
+        <PropertyRef Name="LopId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TaiKhoan__CoVanH__7F2BE32F">
+    <End Role="CoVanHocTap" Type="Self.CoVanHocTap" Multiplicity="0..1" />
+    <End Role="TaiKhoan" Type="Self.TaiKhoan" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CoVanHocTap">
+        <PropertyRef Name="CoVanHocTapId" />
+      </Principal>
+      <Dependent Role="TaiKhoan">
+        <PropertyRef Name="CoVanHocTapId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TaiKhoan__NguoiG__01142BA1">
+    <End Role="NguoiGiamSat" Type="Self.NguoiGiamSat" Multiplicity="0..1" />
+    <End Role="TaiKhoan" Type="Self.TaiKhoan" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="NguoiGiamSat">
+        <PropertyRef Name="NguoiGiamSatId" />
+      </Principal>
+      <Dependent Role="TaiKhoan">
+        <PropertyRef Name="NguoiGiamSatId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TaiKhoan__PhongC__00200768">
+    <End Role="PhongCTSV" Type="Self.PhongCTSV" Multiplicity="0..1" />
+    <End Role="TaiKhoan" Type="Self.TaiKhoan" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="PhongCTSV">
+        <PropertyRef Name="PhongCTSVId" />
+      </Principal>
+      <Dependent Role="TaiKhoan">
+        <PropertyRef Name="PhongCTSVId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TaiKhoan__SinhVi__7E37BEF6">
+    <End Role="SinhVien" Type="Self.SinhVien" Multiplicity="0..1" />
+    <End Role="TaiKhoan" Type="Self.TaiKhoan" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SinhVien">
+        <PropertyRef Name="SinhVienId" />
+      </Principal>
+      <Dependent Role="TaiKhoan">
+        <PropertyRef Name="SinhVienId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TaiKhoan__VaiTro__7D439ABD">
+    <End Role="VaiTro" Type="Self.VaiTro" Multiplicity="1" />
+    <End Role="TaiKhoan" Type="Self.TaiKhoan" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="VaiTro">
+        <PropertyRef Name="VaiTroId" />
+      </Principal>
+      <Dependent Role="TaiKhoan">
+        <PropertyRef Name="VaiTroId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__ThongBao__PhongC__5070F446">
+    <End Role="PhongCTSV" Type="Self.PhongCTSV" Multiplicity="1" />
+    <End Role="ThongBao" Type="Self.ThongBao" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="PhongCTSV">
+        <PropertyRef Name="PhongCTSVId" />
+      </Principal>
+      <Dependent Role="ThongBao">
+        <PropertyRef Name="PhongCTSVId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__ThongBaoN__Thong__5441852A">
+    <End Role="ThongBao" Type="Self.ThongBao" Multiplicity="1" />
+    <End Role="ThongBaoNguoiNhan" Type="Self.ThongBaoNguoiNhan" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ThongBao">
+        <PropertyRef Name="ThongBaoId" />
+      </Principal>
+      <Dependent Role="ThongBaoNguoiNhan">
+        <PropertyRef Name="ThongBaoId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__ThongBaoN__VaiTr__5535A963">
+    <End Role="VaiTro" Type="Self.VaiTro" Multiplicity="1" />
+    <End Role="ThongBaoNguoiNhan" Type="Self.ThongBaoNguoiNhan" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="VaiTro">
+        <PropertyRef Name="VaiTroId" />
+      </Principal>
+      <Dependent Role="ThongBaoNguoiNhan">
+        <PropertyRef Name="VaiTroId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="QLDRLModel2StoreContainer">
+    <EntitySet Name="CoVanHocTap" EntityType="Self.CoVanHocTap" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DangKyHoatDong" EntityType="Self.DangKyHoatDong" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DiaDiem" EntityType="Self.DiaDiem" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DiemRenLuyen" EntityType="Self.DiemRenLuyen" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DonViToChuc" EntityType="Self.DonViToChuc" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DonViToChucHoatDong" EntityType="Self.DonViToChucHoatDong" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="GiamSatHoatDong" EntityType="Self.GiamSatHoatDong" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="HoatDong" EntityType="Self.HoatDong" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="KetQuaGiamSat" EntityType="Self.KetQuaGiamSat" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Lop" EntityType="Self.Lop" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="NguoiGiamSat" EntityType="Self.NguoiGiamSat" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="PhanHoi" EntityType="Self.PhanHoi" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="PhongCTSV" EntityType="Self.PhongCTSV" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="SinhVien" EntityType="Self.SinhVien" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TaiKhoan" EntityType="Self.TaiKhoan" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ThongBao" EntityType="Self.ThongBao" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ThongBaoNguoiNhan" EntityType="Self.ThongBaoNguoiNhan" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="VaiTro" EntityType="Self.VaiTro" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK__DangKyHoa__HoatD__5BE2A6F2" Association="Self.FK__DangKyHoa__HoatD__5BE2A6F2">
+      <End Role="HoatDong" EntitySet="HoatDong" />
+      <End Role="DangKyHoatDong" EntitySet="DangKyHoatDong" />
+    </AssociationSet>
+    <AssociationSet Name="FK__DangKyHoa__SinhV__5AEE82B9" Association="Self.FK__DangKyHoa__SinhV__5AEE82B9">
+      <End Role="SinhVien" EntitySet="SinhVien" />
+      <End Role="DangKyHoatDong" EntitySet="DangKyHoatDong" />
+    </AssociationSet>
+    <AssociationSet Name="FK__DiemRenLu__SinhV__74AE54BC" Association="Self.FK__DiemRenLu__SinhV__74AE54BC">
+      <End Role="SinhVien" EntitySet="SinhVien" />
+      <End Role="DiemRenLuyen" EntitySet="DiemRenLuyen" />
+    </AssociationSet>
+    <AssociationSet Name="FK__DonViToCh__DonVi__151B244E" Association="Self.FK__DonViToCh__DonVi__151B244E">
+      <End Role="DonViToChuc" EntitySet="DonViToChuc" />
+      <End Role="DonViToChucHoatDong" EntitySet="DonViToChucHoatDong" />
+    </AssociationSet>
+    <AssociationSet Name="FK__DonViToCh__HoatD__160F4887" Association="Self.FK__DonViToCh__HoatD__160F4887">
+      <End Role="HoatDong" EntitySet="HoatDong" />
+      <End Role="DonViToChucHoatDong" EntitySet="DonViToChucHoatDong" />
+    </AssociationSet>
+    <AssociationSet Name="FK__GiamSatHo__HoatD__6383C8BA" Association="Self.FK__GiamSatHo__HoatD__6383C8BA">
+      <End Role="HoatDong" EntitySet="HoatDong" />
+      <End Role="GiamSatHoatDong" EntitySet="GiamSatHoatDong" />
+    </AssociationSet>
+    <AssociationSet Name="FK__GiamSatHo__Nguoi__628FA481" Association="Self.FK__GiamSatHo__Nguoi__628FA481">
+      <End Role="NguoiGiamSat" EntitySet="NguoiGiamSat" />
+      <End Role="GiamSatHoatDong" EntitySet="GiamSatHoatDong" />
+    </AssociationSet>
+    <AssociationSet Name="FK__HoatDong__DiaDie__18EBB532" Association="Self.FK__HoatDong__DiaDie__18EBB532">
+      <End Role="DiaDiem" EntitySet="DiaDiem" />
+      <End Role="HoatDong" EntitySet="HoatDong" />
+    </AssociationSet>
+    <AssociationSet Name="FK__HoatDong__PhongC__4BAC3F29" Association="Self.FK__HoatDong__PhongC__4BAC3F29">
+      <End Role="PhongCTSV" EntitySet="PhongCTSV" />
+      <End Role="HoatDong" EntitySet="HoatDong" />
+    </AssociationSet>
+    <AssociationSet Name="FK__KetQuaGia__HoatD__6C190EBB" Association="Self.FK__KetQuaGia__HoatD__6C190EBB">
+      <End Role="HoatDong" EntitySet="HoatDong" />
+      <End Role="KetQuaGiamSat" EntitySet="KetQuaGiamSat" />
+    </AssociationSet>
+    <AssociationSet Name="FK__KetQuaGia__Nguoi__6D0D32F4" Association="Self.FK__KetQuaGia__Nguoi__6D0D32F4">
+      <End Role="NguoiGiamSat" EntitySet="NguoiGiamSat" />
+      <End Role="KetQuaGiamSat" EntitySet="KetQuaGiamSat" />
+    </AssociationSet>
+    <AssociationSet Name="FK__KetQuaGia__SinhV__6B24EA82" Association="Self.FK__KetQuaGia__SinhV__6B24EA82">
+      <End Role="SinhVien" EntitySet="SinhVien" />
+      <End Role="KetQuaGiamSat" EntitySet="KetQuaGiamSat" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Lop__CoVanHocTap__4222D4EF" Association="Self.FK__Lop__CoVanHocTap__4222D4EF">
+      <End Role="CoVanHocTap" EntitySet="CoVanHocTap" />
+      <End Role="Lop" EntitySet="Lop" />
+    </AssociationSet>
+    <AssociationSet Name="FK__PhanHoi__HoatDon__19DFD96B" Association="Self.FK__PhanHoi__HoatDon__19DFD96B">
+      <End Role="HoatDong" EntitySet="HoatDong" />
+      <End Role="PhanHoi" EntitySet="PhanHoi" />
+    </AssociationSet>
+    <AssociationSet Name="FK__PhanHoi__PhongCT__797309D9" Association="Self.FK__PhanHoi__PhongCT__797309D9">
+      <End Role="PhongCTSV" EntitySet="PhongCTSV" />
+      <End Role="PhanHoi" EntitySet="PhanHoi" />
+    </AssociationSet>
+    <AssociationSet Name="FK__PhanHoi__SinhVie__787EE5A0" Association="Self.FK__PhanHoi__SinhVie__787EE5A0">
+      <End Role="SinhVien" EntitySet="SinhVien" />
+      <End Role="PhanHoi" EntitySet="PhanHoi" />
+    </AssociationSet>
+    <AssociationSet Name="FK__SinhVien__LopId__47DBAE45" Association="Self.FK__SinhVien__LopId__47DBAE45">
+      <End Role="Lop" EntitySet="Lop" />
+      <End Role="SinhVien" EntitySet="SinhVien" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TaiKhoan__CoVanH__7F2BE32F" Association="Self.FK__TaiKhoan__CoVanH__7F2BE32F">
+      <End Role="CoVanHocTap" EntitySet="CoVanHocTap" />
+      <End Role="TaiKhoan" EntitySet="TaiKhoan" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TaiKhoan__NguoiG__01142BA1" Association="Self.FK__TaiKhoan__NguoiG__01142BA1">
+      <End Role="NguoiGiamSat" EntitySet="NguoiGiamSat" />
+      <End Role="TaiKhoan" EntitySet="TaiKhoan" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TaiKhoan__PhongC__00200768" Association="Self.FK__TaiKhoan__PhongC__00200768">
+      <End Role="PhongCTSV" EntitySet="PhongCTSV" />
+      <End Role="TaiKhoan" EntitySet="TaiKhoan" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TaiKhoan__SinhVi__7E37BEF6" Association="Self.FK__TaiKhoan__SinhVi__7E37BEF6">
+      <End Role="SinhVien" EntitySet="SinhVien" />
+      <End Role="TaiKhoan" EntitySet="TaiKhoan" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TaiKhoan__VaiTro__7D439ABD" Association="Self.FK__TaiKhoan__VaiTro__7D439ABD">
+      <End Role="VaiTro" EntitySet="VaiTro" />
+      <End Role="TaiKhoan" EntitySet="TaiKhoan" />
+    </AssociationSet>
+    <AssociationSet Name="FK__ThongBao__PhongC__5070F446" Association="Self.FK__ThongBao__PhongC__5070F446">
+      <End Role="PhongCTSV" EntitySet="PhongCTSV" />
+      <End Role="ThongBao" EntitySet="ThongBao" />
+    </AssociationSet>
+    <AssociationSet Name="FK__ThongBaoN__Thong__5441852A" Association="Self.FK__ThongBaoN__Thong__5441852A">
+      <End Role="ThongBao" EntitySet="ThongBao" />
+      <End Role="ThongBaoNguoiNhan" EntitySet="ThongBaoNguoiNhan" />
+    </AssociationSet>
+    <AssociationSet Name="FK__ThongBaoN__VaiTr__5535A963" Association="Self.FK__ThongBaoN__VaiTr__5535A963">
+      <End Role="VaiTro" EntitySet="VaiTro" />
+      <End Role="ThongBaoNguoiNhan" EntitySet="ThongBaoNguoiNhan" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

@@ -1,0 +1,84 @@
+﻿@model CNPMCK.Models.ViewModels.DanhSachSinhVienHoatDongVM
+@{ Layout = "~/Views/Shared/_LayoutCTSV.cshtml"; }
+
+<div class="container mt-4">
+    <div class="card shadow-lg">
+        <div class="card-header bg-info text-white">
+            <h3 class="mb-0">📌 @Model.TenHoatDong</h3>
+        </div>
+        <div class="card-body">
+            <p class="mb-1">
+                ⏰ <strong>@Model.NgayBatDau.ToString("dd/MM/yyyy")</strong> -
+                <strong>@Model.NgayKetThuc.ToString("dd/MM/yyyy")</strong>
+            </p>
+            <p class="mb-3">📍 Địa điểm: <strong>@Model.DiaDiem</strong></p>
+
+            <table class="table table-bordered table-hover align-middle shadow-sm">
+                <thead class="table-primary">
+                    <tr>
+                        <th>MSSV</th>
+                        <th>Họ tên</th>
+                        <th>Lớp</th>
+                        <th>Trạng thái</th>
+                        <th>Ngày đăng ký</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model.SinhVienList != null && Model.SinhVienList.Any())
+                    {
+                        foreach (var sv in Model.SinhVienList)
+                        {
+                            <tr>
+                                <td class="fw-bold">@sv.MSSV</td>
+                                <td>@sv.HoTen</td>
+                                <td>@sv.Lop</td>
+                                <td>
+                                    @if (sv.TrangThai == "Đã duyệt")
+                                    {
+                                        <span class="badge bg-success">✅ @sv.TrangThai</span>
+                                    }
+                                    else if (sv.TrangThai == "Chờ duyệt")
+                                    {
+                                        <span class="badge bg-warning text-dark">⏳ @sv.TrangThai</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-secondary">❌ @sv.TrangThai</span>
+                                    }
+                                </td>
+                                <td>
+                                    @(sv.NgayDangKy.HasValue ? sv.NgayDangKy.Value.ToString("dd/MM/yyyy") : "—")
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="5" class="text-center text-muted">
+                                🚫 Chưa có sinh viên đăng ký
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<style>
+    .card {
+        border-radius: 15px;
+    }
+
+    .table-hover tbody tr:hover {
+        background-color: #f9f9f9;
+        transition: background-color 0.3s ease;
+    }
+
+    .badge {
+        font-size: 0.9rem;
+        padding: 6px 10px;
+        border-radius: 8px;
+    }
+</style>

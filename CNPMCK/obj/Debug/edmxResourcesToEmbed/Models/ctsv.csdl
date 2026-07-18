@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="QLDRLModel1" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="DangKyHoatDong">
+    <Key>
+      <PropertyRef Name="DangKyId" />
+    </Key>
+    <Property Name="DangKyId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="SinhVienId" Type="Int32" Nullable="false" />
+    <Property Name="HoatDongId" Type="Int32" Nullable="false" />
+    <Property Name="NgayDangKy" Type="DateTime" Precision="3" />
+    <Property Name="TrangThai" Type="String" MaxLength="30" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="HoatDong" Relationship="Self.FK__DangKyHoa__HoatD__5BE2A6F2" FromRole="DangKyHoatDong" ToRole="HoatDong" />
+  </EntityType>
+  <EntityType Name="HoatDong">
+    <Key>
+      <PropertyRef Name="HoatDongId" />
+    </Key>
+    <Property Name="HoatDongId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Ten" Type="String" MaxLength="150" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="NoiDung" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="NgayBatDau" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="NgayKetThuc" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="DiemToiDa" Type="Decimal" Precision="5" Scale="2" />
+    <Property Name="PhongCTSVId" Type="Int32" Nullable="false" />
+    <Property Name="DiaDiemId" Type="Int32" />
+    <Property Name="AnhPoster" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="SoLuongToiThieu" Type="Int32" Nullable="false" />
+    <Property Name="SoLuongToiDa" Type="Int32" Nullable="false" />
+    <Property Name="TrangThai" Type="String" MaxLength="30" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="HocKy" Type="Int32" Nullable="false" />
+    <Property Name="NamHoc" Type="String" MaxLength="20" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="NgayMoDangKy" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="HanDangKy" Type="DateTime" Nullable="false" Precision="3" />
+    <NavigationProperty Name="DangKyHoatDongs" Relationship="Self.FK__DangKyHoa__HoatD__5BE2A6F2" FromRole="HoatDong" ToRole="DangKyHoatDong" />
+    <NavigationProperty Name="PhongCTSV" Relationship="Self.FK__HoatDong__PhongC__4BAC3F29" FromRole="HoatDong" ToRole="PhongCTSV" />
+  </EntityType>
+  <EntityType Name="PhongCTSV">
+    <Key>
+      <PropertyRef Name="PhongCTSVId" />
+    </Key>
+    <Property Name="PhongCTSVId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Ten" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Email" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="DienThoai" Type="String" MaxLength="15" FixedLength="false" Unicode="true" />
+    <Property Name="Anh" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="HoatDongs" Relationship="Self.FK__HoatDong__PhongC__4BAC3F29" FromRole="PhongCTSV" ToRole="HoatDong" />
+  </EntityType>
+  <Association Name="FK__DangKyHoa__HoatD__5BE2A6F2">
+    <End Role="HoatDong" Type="Self.HoatDong" Multiplicity="1" />
+    <End Role="DangKyHoatDong" Type="Self.DangKyHoatDong" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HoatDong">
+        <PropertyRef Name="HoatDongId" />
+      </Principal>
+      <Dependent Role="DangKyHoatDong">
+        <PropertyRef Name="HoatDongId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__HoatDong__PhongC__4BAC3F29">
+    <End Role="PhongCTSV" Type="Self.PhongCTSV" Multiplicity="1" />
+    <End Role="HoatDong" Type="Self.HoatDong" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="PhongCTSV">
+        <PropertyRef Name="PhongCTSVId" />
+      </Principal>
+      <Dependent Role="HoatDong">
+        <PropertyRef Name="PhongCTSVId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="QLDRLEntities1" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="DangKyHoatDongs" EntityType="Self.DangKyHoatDong" />
+    <EntitySet Name="HoatDongs" EntityType="Self.HoatDong" />
+    <EntitySet Name="PhongCTSVs" EntityType="Self.PhongCTSV" />
+    <AssociationSet Name="FK__DangKyHoa__HoatD__5BE2A6F2" Association="Self.FK__DangKyHoa__HoatD__5BE2A6F2">
+      <End Role="HoatDong" EntitySet="HoatDongs" />
+      <End Role="DangKyHoatDong" EntitySet="DangKyHoatDongs" />
+    </AssociationSet>
+    <AssociationSet Name="FK__HoatDong__PhongC__4BAC3F29" Association="Self.FK__HoatDong__PhongC__4BAC3F29">
+      <End Role="PhongCTSV" EntitySet="PhongCTSVs" />
+      <End Role="HoatDong" EntitySet="HoatDongs" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

@@ -1,0 +1,157 @@
+﻿@model CNPMCK.Models.ViewModels.TaiKhoanCreateVM
+
+@{
+    Layout = "~/Views/Shared/_LayoutCTSV.cshtml";
+}
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show">
+        ✅ @TempData["Success"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+<div class="d-flex justify-content-center mt-4">
+    <div class="card shadow-lg w-100" style="max-width: 750px; border-radius:15px;">
+        <div class="card-header bg-primary text-white">
+            <h4 class="mb-0"><i class="bi bi-person-plus"></i> Tạo người dùng</h4>
+        </div>
+        <div class="card-body">
+            @using (Html.BeginForm())
+            {
+                @Html.AntiForgeryToken()
+
+                <!-- HIỂN THỊ TẤT CẢ LỖI -->
+                @Html.ValidationSummary(true, "", new { @class = "alert alert-danger" })
+
+                <!-- VAI TRÒ -->
+                <div class="mb-3">
+                    <label class="fw-bold">🎭 Vai trò</label>
+                    @Html.DropDownListFor(
+                        m => m.VaiTroId,
+                        (SelectList)ViewBag.VaiTroId,
+                        "-- Chọn vai trò --",
+                        new { @class = "form-select shadow-sm", id = "vaiTro" }
+                    )
+                    @Html.ValidationMessageFor(m => m.VaiTroId, "", new { @class = "text-danger" })
+                </div>
+
+                <!-- HỌ TÊN -->
+                <div class="mb-3">
+                    <label class="fw-bold">👤 Họ tên</label>
+                    @Html.TextBoxFor(m => m.HoTen, new { @class = "form-control shadow-sm", placeholder = "Nhập họ tên" })
+                    @Html.ValidationMessageFor(m => m.HoTen, "", new { @class = "text-danger" })
+                </div>
+
+                <!-- ================= SINH VIÊN ================= -->
+                <div id="sinhvien" style="display:none">
+                    <div class="mb-3">
+                        <label class="fw-bold">🎓 MSSV</label>
+                        @Html.TextBoxFor(m => m.MSSV, new { @class = "form-control shadow-sm", placeholder = "Nhập MSSV" })
+                        @Html.ValidationMessageFor(m => m.MSSV, "", new { @class = "text-danger" })
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="fw-bold">📅 Ngày sinh</label>
+                        @Html.TextBoxFor(m => m.NgaySinh, "{0:yyyy-MM-dd}", new { type = "date", @class = "form-control shadow-sm" })
+                        @Html.ValidationMessageFor(m => m.NgaySinh, "", new { @class = "text-danger" })
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="fw-bold">🏫 Lớp</label>
+                        @Html.DropDownListFor(m => m.LopId, (SelectList)ViewBag.LopId, "-- Chọn lớp --", new { @class = "form-select shadow-sm" })
+                        @Html.ValidationMessageFor(m => m.LopId, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+
+                <!-- EMAIL -->
+                <div class="mb-3">
+                    <label class="fw-bold">📧 Email</label>
+                    @Html.TextBoxFor(m => m.Email, new { @class = "form-control shadow-sm", type = "email", placeholder = "example@domain.com" })
+                    @Html.ValidationMessageFor(m => m.Email, "", new { @class = "text-danger" })
+                </div>
+
+                <!-- ĐIỆN THOẠI -->
+                <div class="mb-4">
+                    <label class="fw-bold">📞 Điện thoại</label>
+                    @Html.TextBoxFor(m => m.DienThoai, new { @class = "form-control shadow-sm", placeholder = "Nhập số điện thoại" })
+                    @Html.ValidationMessageFor(m => m.DienThoai, "", new { @class = "text-danger" })
+                </div>
+
+                <hr />
+                <h5 class="fw-bold mb-3">🔑 Tài khoản</h5>
+
+                <!-- TÊN ĐĂNG NHẬP -->
+                <div class="mb-3">
+                    <label class="fw-bold">👤 Tên đăng nhập</label>
+                    @Html.TextBoxFor(m => m.TenDangNhap, new { @class = "form-control shadow-sm", placeholder = "Tên đăng nhập" })
+                    @Html.ValidationMessageFor(m => m.TenDangNhap, "", new { @class = "text-danger" })
+                </div>
+
+                <!-- MẬT KHẨU -->
+                <div class="mb-3">
+                    <label class="fw-bold">🔒 Mật khẩu</label>
+                    <div class="input-group">
+                        @Html.PasswordFor(m => m.MatKhau, new { @class = "form-control shadow-sm", id = "matKhau", placeholder = "Nhập mật khẩu" })
+                        <span class="input-group-text" style="cursor:pointer" onclick="togglePassword('matKhau')">👁</span>
+                    </div>
+                    @Html.ValidationMessageFor(m => m.MatKhau, "", new { @class = "text-danger" })
+                </div>
+
+                <!-- XÁC NHẬN MẬT KHẨU -->
+                <div class="mb-4">
+                    <label class="fw-bold">🔒 Xác nhận mật khẩu</label>
+                    <div class="input-group">
+                        @Html.PasswordFor(m => m.XacNhanMatKhau, new { @class = "form-control shadow-sm", id = "xacNhanMatKhau", placeholder = "Nhập lại mật khẩu" })
+                        <span class="input-group-text" style="cursor:pointer" onclick="togglePassword('xacNhanMatKhau')">👁</span>
+                    </div>
+                    @Html.ValidationMessageFor(m => m.XacNhanMatKhau, "", new { @class = "text-danger" })
+                </div>
+
+                <!-- SUBMIT -->
+                <button type="submit" class="btn btn-success px-4">
+                    💾 Lưu
+                </button>
+                @Html.ActionLink("⬅️ Quay lại", "Index", null, new { @class = "btn btn-secondary px-4 ms-2" })
+            }
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        function toggleForm() {
+            let role = $("#vaiTro").val();
+            if (role === "1") {
+                $("#sinhvien").slideDown();
+            } else {
+                $("#sinhvien").slideUp();
+            }
+        }
+
+        function togglePassword(id) {
+            const input = document.getElementById(id);
+            input.type = input.type === "password" ? "text" : "password";
+        }
+
+        $("#vaiTro").change(toggleForm);
+        toggleForm();
+    </script>
+}
+
+<style>
+    .btn {
+        transition: all 0.3s ease;
+    }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+    .form-control:focus, .form-select:focus {
+        border-color: #0d6efd;
+        box-shadow: 0 0 8px rgba(13,110,253,0.4);
+    }
+</style>

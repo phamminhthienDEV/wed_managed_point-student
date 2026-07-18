@@ -1,0 +1,57 @@
+﻿@model CNPMCK.Models.ViewModels.PhanHoiHoatDongVM
+@{
+    Layout = "~/Views/Shared/_LayoutSinhVien.cshtml";
+}
+
+<div class="card shadow-lg p-4 mb-4">
+    <h3 class="text-primary mb-4 fw-bold">
+        <i class="bi bi-chat-dots me-2"></i> Gửi phản hồi về hoạt động
+    </h3>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">
+            <i class="bi bi-check-circle-fill me-2"></i> @TempData["Success"]
+        </div>
+    }
+
+    @using (Html.BeginForm(null, null, FormMethod.Post, new { @class = "needs-validation" }))
+    {
+        @Html.AntiForgeryToken()
+
+        <!-- Chọn hoạt động -->
+        <div class="mb-3">
+            <label class="fw-bold text-secondary">
+                <i class="bi bi-list-task me-2"></i> Hoạt động
+            </label>
+            @Html.DropDownListFor(
+                m => m.HoatDongId,
+                Model.HoatDongs,
+                "-- Chọn hoạt động --",
+                new { @class = "form-select border-primary shadow-sm" }
+            )
+            <small class="text-muted">Hãy chọn hoạt động mà bạn muốn phản hồi.</small>
+            @Html.ValidationMessageFor(m => m.HoatDongId, "", new { @class = "text-danger" })
+        </div>
+
+        <!-- Nội dung phản hồi -->
+        <div class="mb-3">
+            <label class="fw-bold text-secondary">
+                <i class="bi bi-pencil-square me-2"></i> Nội dung phản hồi
+            </label>
+            @Html.TextAreaFor(
+                m => m.NoiDung,
+                new { @class = "form-control border-info shadow-sm", rows = 5, placeholder = "Nhập nội dung phản hồi chi tiết của bạn..." }
+            )
+            <small class="text-muted">Ví dụ: Cảm nhận, góp ý, hoặc đề xuất cải thiện cho hoạt động.</small>
+            @Html.ValidationMessageFor(m => m.NoiDung, "", new { @class = "text-danger" })
+        </div>
+
+        <!-- Nút gửi -->
+        <div class="text-end">
+            <button type="submit" class="btn btn-success px-4">
+                <i class="bi bi-send-fill me-2"></i> Gửi phản hồi
+            </button>
+        </div>
+    }
+</div>

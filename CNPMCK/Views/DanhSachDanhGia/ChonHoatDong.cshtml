@@ -1,0 +1,71 @@
+﻿@model List<CNPMCK.Models.ViewModels.HoatDongVms>
+@{ Layout = "~/Views/Shared/_LayoutCTSV.cshtml"; }
+
+<div class="container mt-4">
+    <div class="card shadow-lg">
+        <div class="card-header bg-info text-white">
+            <h3 class="mb-0">✅ Hoạt động đủ điều kiện xét duyệt</h3>
+        </div>
+        <div class="card-body">
+            <table class="table table-bordered table-hover align-middle shadow-sm">
+                <thead class="table-primary">
+                    <tr>
+                        <th>Tên hoạt động</th>
+                        <th>Học kỳ</th>
+                        <th>Năm học</th>
+                        <th class="text-center">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
+                        foreach (var item in Model)
+                        {
+                            <tr>
+                                <td class="fw-bold">📌 @item.Ten</td>
+                                <td>📖 Học kỳ @item.HocKy</td>
+                                <td>📅 @item.NamHoc</td>
+                                <td class="text-center">
+                                    @Html.ActionLink(
+                                        "🔎 Xét duyệt",
+                                        "DSDanhGia",
+                                        "DanhSachDanhGia",
+                                        new { hoatDongId = item.HoatDongId },
+                                        new { @class = "btn btn-success btn-sm px-3" }
+                                    )
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="4" class="text-center text-muted">
+                                🚫 Không có hoạt động nào đủ điều kiện xét duyệt
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<style>
+    .card {
+        border-radius: 15px;
+    }
+
+    .table-hover tbody tr:hover {
+        background-color: #f9f9f9;
+        transition: background-color 0.3s ease;
+    }
+
+    .btn {
+        transition: all 0.3s ease;
+    }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+</style>

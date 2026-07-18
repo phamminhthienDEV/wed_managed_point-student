@@ -1,0 +1,1272 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CNPMCK\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|d:\\cnpmck\\cnpmck\\views\\danhgiaketqua\\danhsachsinhvien.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\danhgiaketqua\\danhsachsinhvien.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\danhgiasinhvienvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\danhgiasinhvienvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\danhsachdanhgiavm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\danhsachdanhgiavm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\giamsat\\danhsachsv.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\giamsat\\danhsachsv.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\giamsatdashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\giamsatdashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\controllers\\hoatdongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\controllers\\hoatdongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\taikhoans\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\taikhoans\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\diemdanh\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\diemdanh\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\nhanphanhoi\\danhsachphanhoi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\nhanphanhoi\\danhsachphanhoi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\img\\anh2.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\img\\anh2.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\img\\anh1.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\img\\anh1.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\diemdanh\\chonhoatdong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\diemdanh\\chonhoatdong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\hoatdongsinhvienvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\hoatdongsinhvienvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\hoatdongduocphancongvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\hoatdongduocphancongvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\diemdanhhoatdongvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\diemdanhhoatdongvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\ctsvdashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\ctsvdashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\controllers\\diemdanhcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\controllers\\diemdanhcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\sinhviendiemdanhvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\sinhviendiemdanhvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\hoatdongvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\hoatdongvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\danhsachdanhgia\\dsdanhgia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\danhsachdanhgia\\dsdanhgia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\quanlytaikhoan\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\quanlytaikhoan\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\danhgiaketqua\\hoatdongduocphancong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\danhgiaketqua\\hoatdongduocphancong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\duyetketquavm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\duyetketquavm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\controllers\\danhsachdanhgiacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\controllers\\danhsachdanhgiacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\controllers\\giamsatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\controllers\\giamsatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\controllers\\danhgiaketquacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\controllers\\danhgiaketquacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\danhsachdanhgia\\chonhoatdong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\danhsachdanhgia\\chonhoatdong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\controllers\\taikhoanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\controllers\\taikhoanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\hoatdong\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\hoatdong\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\hoatdong\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\hoatdong\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\hoatdong\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\hoatdong\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\hoatdong\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\hoatdong\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\hoatdong\\phanconggiamsat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\hoatdong\\phanconggiamsat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\phanhoisv\\guiphanhoi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\phanhoisv\\guiphanhoi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\controllers\\phanhoisvcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\controllers\\phanhoisvcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\thongbao\\guithongbao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\thongbao\\guithongbao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\phongctsvs\\danhsachsinhvienhoatdong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\phongctsvs\\danhsachsinhvienhoatdong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\phongctsvs\\dashboardctsv.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\phongctsvs\\dashboardctsv.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\phongctsvs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\phongctsvs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\phongctsvs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\phongctsvs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\shared\\_layoutsinhvien.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\shared\\_layoutsinhvien.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\shared\\_layoutgiamsat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\shared\\_layoutgiamsat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\shared\\_layoutctsv.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\shared\\_layoutctsv.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\controllers\\dangkihoatdongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\controllers\\dangkihoatdongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\controllers\\quanlytaikhoancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\controllers\\quanlytaikhoancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\controllers\\sinhviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\controllers\\sinhviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\controllers\\phongctsvscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\controllers\\phongctsvscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\controllers\\nhanphanhoicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\controllers\\nhanphanhoicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\danhsachsinhvienhoatdongvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\danhsachsinhvienhoatdongvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\giamsat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\giamsat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\thongbaogs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\thongbaogs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\sinhvien\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\sinhvien\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\sinhviendashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\sinhviendashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\controllers\\thongbaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\controllers\\thongbaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\sinhviengsitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\sinhviengsitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\phongctsvs\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\phongctsvs\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\hoatdongvms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\hoatdongvms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\phanhoictsvvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\phanhoictsvvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\dangkihoatdong\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\dangkihoatdong\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\phanhoihoatdongvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\phanhoihoatdongvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\thongbaovm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\thongbaovm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\dangkihoatdong\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\dangkihoatdong\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\guithongbaovm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\guithongbaovm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\hoatdongdathamgiavm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\hoatdongdathamgiavm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\phongctsvs\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\phongctsvs\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\phongctsvs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\phongctsvs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\taikhoans\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\taikhoans\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\taikhoans\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\taikhoans\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\phanconggiamsatvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\phanconggiamsatvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\img\\anh0.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\img\\anh0.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\models\\viewmodels\\taikhoancreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\models\\viewmodels\\taikhoancreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|D:\\CNPMCK\\cnpmck\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60A0A7AA-703A-4284-9219-2BB7E5DD91E9}|CNPMCK\\CNPMCK.csproj|solutionrelative:cnpmck\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CNPMCK\\CNPMCK\\App_Start\\RouteConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CNPMCK\\App_Start\\RouteConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "CNPMCK\\App_Start\\RouteConfig.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T11:05:29.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DanhSachSinhVien.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\DanhGiaKetQua\\DanhSachSinhVien.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\DanhGiaKetQua\\DanhSachSinhVien.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\DanhGiaKetQua\\DanhSachSinhVien.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\DanhGiaKetQua\\DanhSachSinhVien.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAABcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T12:56:05.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HoatDongController.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Controllers\\HoatDongController.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Controllers\\HoatDongController.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Controllers\\HoatDongController.cs",
+              "RelativeToolTip": "CNPMCK\\Controllers\\HoatDongController.cs",
+              "ViewState": "AgIAAPgAAAAAAAAAAAAqwDwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T06:48:19.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\TaiKhoans\\Login.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\TaiKhoans\\Login.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\TaiKhoans\\Login.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\TaiKhoans\\Login.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAADQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T10:51:28.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "anh2.jpg - Bitmap [207x244, 24 bit, JPG]",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\img\\anh2.jpg",
+              "RelativeDocumentMoniker": "CNPMCK\\img\\anh2.jpg",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\img\\anh2.jpg - Bitmap [207x244, 24 bit, JPG]",
+              "RelativeToolTip": "CNPMCK\\img\\anh2.jpg - Bitmap [207x244, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-12-23T22:17:48.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "anh1.jpg - Bitmap [1280x720, 24 bit, JPG]",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\img\\anh1.jpg",
+              "RelativeDocumentMoniker": "CNPMCK\\img\\anh1.jpg",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\img\\anh1.jpg - Bitmap [1280x720, 24 bit, JPG]",
+              "RelativeToolTip": "CNPMCK\\img\\anh1.jpg - Bitmap [1280x720, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-12-23T22:17:46.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T19:30:19.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ChonHoatDong.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\DiemDanh\\ChonHoatDong.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\DiemDanh\\ChonHoatDong.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\DiemDanh\\ChonHoatDong.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\DiemDanh\\ChonHoatDong.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T17:20:55.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\DiemDanh\\Index.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\DiemDanh\\Index.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\DiemDanh\\Index.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\DiemDanh\\Index.cshtml",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAcwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T17:01:49.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DiemDanhController.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Controllers\\DiemDanhController.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Controllers\\DiemDanhController.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Controllers\\DiemDanhController.cs",
+              "RelativeToolTip": "CNPMCK\\Controllers\\DiemDanhController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowEQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T17:00:20.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DiemDanhHoatDongVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\DiemDanhHoatDongVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\DiemDanhHoatDongVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\DiemDanhHoatDongVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\DiemDanhHoatDongVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T16:59:54.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SinhVienDiemDanhVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\SinhVienDiemDanhVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\SinhVienDiemDanhVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\SinhVienDiemDanhVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\SinhVienDiemDanhVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T16:59:19.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ThongBaoGS.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\ThongBaoGS.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\ThongBaoGS.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\ThongBaoGS.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\ThongBaoGS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T16:42:54.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DanhSachDanhGiaVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\DanhSachDanhGiaVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\DanhSachDanhGiaVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\DanhSachDanhGiaVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\DanhSachDanhGiaVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T13:27:11.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DanhGiaSinhVienVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\DanhGiaSinhVienVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\DanhGiaSinhVienVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\DanhGiaSinhVienVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\DanhGiaSinhVienVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T12:57:27.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HoatDongDuocPhanCongVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\HoatDongDuocPhanCongVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\HoatDongDuocPhanCongVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\HoatDongDuocPhanCongVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\HoatDongDuocPhanCongVM.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T12:48:41.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HoatDongDuocPhanCong.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\DanhGiaKetQua\\HoatDongDuocPhanCong.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\DanhGiaKetQua\\HoatDongDuocPhanCong.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\DanhGiaKetQua\\HoatDongDuocPhanCong.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\DanhGiaKetQua\\HoatDongDuocPhanCong.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T12:47:34.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DanhGiaKetQuaController.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Controllers\\DanhGiaKetQuaController.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Controllers\\DanhGiaKetQuaController.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Controllers\\DanhGiaKetQuaController.cs",
+              "RelativeToolTip": "CNPMCK\\Controllers\\DanhGiaKetQuaController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwFsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T12:46:39.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DanhSachSV.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\GiamSat\\DanhSachSV.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\GiamSat\\DanhSachSV.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\GiamSat\\DanhSachSV.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\GiamSat\\DanhSachSV.cshtml",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAAKcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T08:27:17.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "SinhVienGSItem.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\SinhVienGSItem.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\SinhVienGSItem.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\SinhVienGSItem.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\SinhVienGSItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T08:26:54.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "_LayoutGiamSat.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\Shared\\_LayoutGiamSat.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\Shared\\_LayoutGiamSat.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\Shared\\_LayoutGiamSat.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\Shared\\_LayoutGiamSat.cshtml",
+              "ViewState": "AgIAALkAAAAAAAAAAAAAAM0AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T07:51:15.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\GiamSat\\Index.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\GiamSat\\Index.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\GiamSat\\Index.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\GiamSat\\Index.cshtml",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAcwOkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T07:49:20.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GiamSatController.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Controllers\\GiamSatController.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Controllers\\GiamSatController.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Controllers\\GiamSatController.cs",
+              "RelativeToolTip": "CNPMCK\\Controllers\\GiamSatController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAwC4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T07:48:20.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GiamSatDashboardVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\GiamSatDashboardVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\GiamSatDashboardVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\GiamSatDashboardVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\GiamSatDashboardVM.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwBUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T07:47:19.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "NhanPhanHoiController.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Controllers\\NhanPhanHoiController.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Controllers\\NhanPhanHoiController.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Controllers\\NhanPhanHoiController.cs",
+              "RelativeToolTip": "CNPMCK\\Controllers\\NhanPhanHoiController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowEIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T03:29:29.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DanhSachPhanHoi.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\NhanPhanHoi\\DanhSachPhanHoi.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\NhanPhanHoi\\DanhSachPhanHoi.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\NhanPhanHoi\\DanhSachPhanHoi.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\NhanPhanHoi\\DanhSachPhanHoi.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAEUAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T03:31:55.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "PhanHoiCTSVVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\PhanHoiCTSVVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\PhanHoiCTSVVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\PhanHoiCTSVVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\PhanHoiCTSVVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T03:28:26.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GuiPhanHoi.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\PhanHoiSV\\GuiPhanHoi.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\PhanHoiSV\\GuiPhanHoi.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\PhanHoiSV\\GuiPhanHoi.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\PhanHoiSV\\GuiPhanHoi.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T19:00:05.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "PhanHoiSVController.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Controllers\\PhanHoiSVController.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Controllers\\PhanHoiSVController.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Controllers\\PhanHoiSVController.cs",
+              "RelativeToolTip": "CNPMCK\\Controllers\\PhanHoiSVController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T18:58:31.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "PhanHoiHoatDongVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\PhanHoiHoatDongVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\PhanHoiHoatDongVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\PhanHoiHoatDongVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\PhanHoiHoatDongVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T18:56:48.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "ThongBaoVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\ThongBaoVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\ThongBaoVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\ThongBaoVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\ThongBaoVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T18:13:42.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\DangKiHoatDong\\Details.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\DangKiHoatDong\\Details.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\DangKiHoatDong\\Details.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\DangKiHoatDong\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T16:23:19.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HoatDongSinhVienVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\HoatDongSinhVienVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\HoatDongSinhVienVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\HoatDongSinhVienVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\HoatDongSinhVienVM.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T16:20:18.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\DangKiHoatDong\\Index.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\DangKiHoatDong\\Index.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\DangKiHoatDong\\Index.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\DangKiHoatDong\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T16:17:08.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "DangKiHoatDongController.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Controllers\\DangKiHoatDongController.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Controllers\\DangKiHoatDongController.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Controllers\\DangKiHoatDongController.cs",
+              "RelativeToolTip": "CNPMCK\\Controllers\\DangKiHoatDongController.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAYwJkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T16:15:25.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "_LayoutSinhVien.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\Shared\\_LayoutSinhVien.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\Shared\\_LayoutSinhVien.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\Shared\\_LayoutSinhVien.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\Shared\\_LayoutSinhVien.cshtml",
+              "ViewState": "AgIAALAAAAAAAAAAAAAMwM0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T13:01:18.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "HoatDongDaThamGiaVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\HoatDongDaThamGiaVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\HoatDongDaThamGiaVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\HoatDongDaThamGiaVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\HoatDongDaThamGiaVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T12:50:58.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\TaiKhoans\\Index.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\TaiKhoans\\Index.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\TaiKhoans\\Index.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\TaiKhoans\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T12:28:48.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "SinhVienDashboardVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\SinhVienDashboardVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\SinhVienDashboardVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\SinhVienDashboardVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\SinhVienDashboardVM.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T12:21:01.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\SinhVien\\Index.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\SinhVien\\Index.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\SinhVien\\Index.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\SinhVien\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAHIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T12:14:32.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "SinhVienController.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Controllers\\SinhVienController.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Controllers\\SinhVienController.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Controllers\\SinhVienController.cs",
+              "RelativeToolTip": "CNPMCK\\Controllers\\SinhVienController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAgwFYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T12:14:25.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\Model1.edmx",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\Model1.edmx",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "CNPMCK\\Models\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-12-22T08:31:26.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PhanCongGiamSat.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\HoatDong\\PhanCongGiamSat.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\HoatDong\\PhanCongGiamSat.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\HoatDong\\PhanCongGiamSat.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\HoatDong\\PhanCongGiamSat.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T06:50:49.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "PhanCongGiamSatVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\PhanCongGiamSatVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\PhanCongGiamSatVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\PhanCongGiamSatVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\PhanCongGiamSatVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T06:49:29.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "_LayoutCTSV.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\Shared\\_LayoutCTSV.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\Shared\\_LayoutCTSV.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\Shared\\_LayoutCTSV.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\Shared\\_LayoutCTSV.cshtml",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAK8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T15:35:04.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DanhSachDanhGiaController.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Controllers\\DanhSachDanhGiaController.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Controllers\\DanhSachDanhGiaController.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Controllers\\DanhSachDanhGiaController.cs",
+              "RelativeToolTip": "CNPMCK\\Controllers\\DanhSachDanhGiaController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwEAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T14:58:51.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "anh0.png - PNG [225x225, 8 bit, PNG]",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\img\\anh0.png",
+              "RelativeDocumentMoniker": "CNPMCK\\img\\anh0.png",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\img\\anh0.png - PNG [225x225, 8 bit, PNG]",
+              "RelativeToolTip": "CNPMCK\\img\\anh0.png - PNG [225x225, 8 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-12-21T10:20:23.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\QuanLyTaiKhoan\\Create.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\QuanLyTaiKhoan\\Create.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\QuanLyTaiKhoan\\Create.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\QuanLyTaiKhoan\\Create.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T08:54:31.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "PhongCTSVsController.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Controllers\\PhongCTSVsController.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Controllers\\PhongCTSVsController.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Controllers\\PhongCTSVsController.cs",
+              "RelativeToolTip": "CNPMCK\\Controllers\\PhongCTSVsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:21:36.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "TaiKhoanCreateVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\TaiKhoanCreateVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\TaiKhoanCreateVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\TaiKhoanCreateVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\TaiKhoanCreateVM.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAxwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T01:23:22.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "QuanLyTaiKhoanController.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Controllers\\QuanLyTaiKhoanController.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Controllers\\QuanLyTaiKhoanController.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Controllers\\QuanLyTaiKhoanController.cs",
+              "RelativeToolTip": "CNPMCK\\Controllers\\QuanLyTaiKhoanController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAswBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:24:44.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\PhongCTSVs\\Index.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\PhongCTSVs\\Index.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\PhongCTSVs\\Index.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\PhongCTSVs\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-20T18:08:52.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\PhongCTSVs\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\PhongCTSVs\\Edit.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\PhongCTSVs\\Edit.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\PhongCTSVs\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-20T18:08:47.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "GuiThongBao.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\ThongBao\\GuiThongBao.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\ThongBao\\GuiThongBao.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\ThongBao\\GuiThongBao.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\ThongBao\\GuiThongBao.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-20T18:07:21.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ThongBaoController.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Controllers\\ThongBaoController.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Controllers\\ThongBaoController.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Controllers\\ThongBaoController.cs",
+              "RelativeToolTip": "CNPMCK\\Controllers\\ThongBaoController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:02:41.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "GuiThongBaoVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\GuiThongBaoVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\GuiThongBaoVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\GuiThongBaoVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\GuiThongBaoVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:01:27.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DuyetKetQuaVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\DuyetKetQuaVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\DuyetKetQuaVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\DuyetKetQuaVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\DuyetKetQuaVM.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T16:22:52.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "HoatDongVms.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\HoatDongVms.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\HoatDongVms.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\HoatDongVms.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\HoatDongVms.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T16:36:08.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DSDanhGia.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\DanhSachDanhGia\\DSDanhGia.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\DanhSachDanhGia\\DSDanhGia.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\DanhSachDanhGia\\DSDanhGia.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\DanhSachDanhGia\\DSDanhGia.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwCIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-20T16:33:28.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ChonHoatDong.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\DanhSachDanhGia\\ChonHoatDong.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\DanhSachDanhGia\\ChonHoatDong.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\DanhSachDanhGia\\ChonHoatDong.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\DanhSachDanhGia\\ChonHoatDong.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-20T16:32:50.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\HoatDong\\Index.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\HoatDong\\Index.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\HoatDong\\Index.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\HoatDong\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-20T06:50:31.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-20T08:04:53.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\HoatDong\\Details.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\HoatDong\\Details.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\HoatDong\\Details.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\HoatDong\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-20T06:58:51.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\HoatDong\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\HoatDong\\Edit.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\HoatDong\\Edit.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\HoatDong\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-20T06:58:12.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\HoatDong\\Create.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\HoatDong\\Create.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\HoatDong\\Create.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\HoatDong\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-20T06:57:53.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HoatDongVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\HoatDongVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\HoatDongVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\HoatDongVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\HoatDongVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T06:46:14.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\PhongCTSVs\\Details.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\PhongCTSVs\\Details.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\PhongCTSVs\\Details.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\PhongCTSVs\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T19:28:11.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "DanhSachSinhVienHoatDongVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\DanhSachSinhVienHoatDongVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\DanhSachSinhVienHoatDongVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\DanhSachSinhVienHoatDongVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\DanhSachSinhVienHoatDongVM.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T19:21:38.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\PhongCTSVs\\Create.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\PhongCTSVs\\Create.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\PhongCTSVs\\Create.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\PhongCTSVs\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T19:01:18.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DanhSachSinhVienHoatDong.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\PhongCTSVs\\DanhSachSinhVienHoatDong.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\PhongCTSVs\\DanhSachSinhVienHoatDong.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\PhongCTSVs\\DanhSachSinhVienHoatDong.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\PhongCTSVs\\DanhSachSinhVienHoatDong.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T19:00:56.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\PhongCTSVs\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\PhongCTSVs\\Delete.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\PhongCTSVs\\Delete.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\PhongCTSVs\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T16:19:01.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DashboardCTSV.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\PhongCTSVs\\DashboardCTSV.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\PhongCTSVs\\DashboardCTSV.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\PhongCTSVs\\DashboardCTSV.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\PhongCTSVs\\DashboardCTSV.cshtml",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAcwJoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T15:21:36.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CTSVDashboardVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\CTSVDashboardVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\CTSVDashboardVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\CTSVDashboardVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\CTSVDashboardVM.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T13:51:03.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\TaiKhoans\\Create.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\TaiKhoans\\Create.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\TaiKhoans\\Create.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\TaiKhoans\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T11:43:53.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CNPMCK\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CNPMCK\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T11:10:25.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CNPMCK\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T10:54:46.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TaiKhoansController.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Controllers\\TaiKhoansController.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Controllers\\TaiKhoansController.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Controllers\\TaiKhoansController.cs",
+              "RelativeToolTip": "CNPMCK\\Controllers\\TaiKhoansController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T10:49:04.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\LoginVM.cs",
+              "RelativeDocumentMoniker": "CNPMCK\\Models\\ViewModels\\LoginVM.cs",
+              "ToolTip": "D:\\CNPMCK\\CNPMCK\\Models\\ViewModels\\LoginVM.cs",
+              "RelativeToolTip": "CNPMCK\\Models\\ViewModels\\LoginVM.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T10:46:32.261Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+﻿@model CNPMCK.Models.ViewModels.CTSVDashboardVM
+@{
+    Layout = "~/Views/Shared/_LayoutCTSV.cshtml";
+}
+
+<div class="container-fluid">
+
+    <!-- ================= HEADER ================= -->
+    <div class="row mb-4 align-items-center">
+        <div class="col-md-12 d-flex justify-content-between align-items-center">
+            <div>
+                <h3 class="fw-bold mb-1 text-primary">🏢 Thông tin quản lý phòng CTSV</h3>
+                <p class="text-muted mb-0 d-flex align-items-center">
+                    <strong class="me-3">📌 @Model.TenPhong</strong>
+                    <span class="me-3">📧 @Model.Email</span>
+                    <span class="me-3">☎️ @Model.DienThoai</span>
+
+                    <!-- Avatar -->
+                    <img src="@Url.Content(string.IsNullOrEmpty(Model.Anh)
+                        ? "~/Content/images/default-avatar.png"
+                        : "~/img/" + Model.Anh)"
+                         class="rounded-circle border shadow-sm ms-2"
+                         width="50"
+                         height="50"
+                         style="object-fit: cover;" />
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= FILTER ================= -->
+    @using (Html.BeginForm("DashboardCTSV", "PhongCTSVs", FormMethod.Get))
+    {
+        <div class="row mb-4">
+            <div class="col-md-3">
+                <label class="fw-bold">📅 Năm học</label>
+                @Html.DropDownListFor(
+                    m => m.NamHoc,
+                    Model.NamHocList,
+                    "— Tất cả năm học —",
+                    new { @class = "form-select shadow-sm", onchange = "this.form.submit();" }
+                )
+            </div>
+
+            <div class="col-md-3">
+                <label class="fw-bold">📖 Học kỳ</label>
+                @Html.DropDownListFor(
+                    m => m.HocKy,
+                    Model.HocKyList,
+                    "— Tất cả học kỳ —",
+                    new { @class = "form-select shadow-sm", onchange = "this.form.submit();" }
+                )
+            </div>
+        </div>
+    }
+
+    <!-- ================= STAT CARDS ================= -->
+    <div class="row g-3 text-center mb-4">
+        <div class="col-md-3">
+            <div class="card bg-primary text-white shadow-lg h-100">
+                <div class="card-body">
+                    <h6>📊 Tổng hoạt động</h6>
+                    <h2 class="fw-bold">@Model.TongHoatDong</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card bg-success text-white shadow-lg h-100">
+                <div class="card-body">
+                    <h6>📝 Mở đăng ký</h6>
+                    <h2 class="fw-bold">@Model.HoatDongMoDangKy</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card bg-warning shadow-lg h-100">
+                <div class="card-body">
+                    <h6>⏳ Đang diễn ra</h6>
+                    <h2 class="fw-bold">@Model.HoatDongDangDienRa</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card bg-secondary text-white shadow-lg h-100">
+                <div class="card-body">
+                    <h6>✅ Đã kết thúc</h6>
+                    <h2 class="fw-bold">@Model.HoatDongDaKetThuc</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= TABLE ================= -->
+    <h4 class="fw-bold mb-3 text-info">📌 Hoạt động đang diễn ra</h4>
+
+    <table class="table table-bordered table-hover align-middle shadow-sm">
+        <thead class="table-primary">
+            <tr>
+                <th>Tên hoạt động</th>
+                <th>Bắt đầu</th>
+                <th>Kết thúc</th>
+                <th>Địa điểm</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (Model.HoatDongDangDienRaList != null && Model.HoatDongDangDienRaList.Any())
+            {
+                foreach (var hd in Model.HoatDongDangDienRaList)
+                {
+                    <tr>
+                        <td>
+                            <a href="@Url.Action("DanhSachSinhVienHoatDong", "PhongCTSVs",
+                                new { hoatDongId = hd.HoatDongId, hocKy = Model.HocKy, namHoc = Model.NamHoc })"
+                               class="text-decoration-none fw-bold text-dark">
+                                🔎 @hd.TenHoatDong
+                            </a>
+                        </td>
+                        <td>📅 @hd.NgayBatDau.ToString("dd/MM/yyyy")</td>
+                        <td>📅 @hd.NgayKetThuc.ToString("dd/MM/yyyy")</td>
+                        <td>📍 @hd.DiaDiem</td>
+                    </tr>
+                }
+            }
+            else
+            {
+                <tr>
+                    <td colspan="4" class="text-center text-muted">
+                        🚫 Không có hoạt động đang diễn ra
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<style>
+    .card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border-radius: 15px;
+    }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+
+    table tbody tr:hover {
+        background-color: #f9f9f9;
+        transition: background-color 0.3s ease;
+    }
+</style>

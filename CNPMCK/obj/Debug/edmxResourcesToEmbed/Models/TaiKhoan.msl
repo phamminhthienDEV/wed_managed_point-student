@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="QLDRLModelStoreContainer" CdmEntityContainer="QLDRLEntities">
+    <EntitySetMapping Name="TaiKhoans">
+      <EntityTypeMapping TypeName="QLDRLModel.TaiKhoan">
+        <MappingFragment StoreEntitySet="TaiKhoan">
+          <ScalarProperty Name="TaiKhoanId" ColumnName="TaiKhoanId" />
+          <ScalarProperty Name="TenDangNhap" ColumnName="TenDangNhap" />
+          <ScalarProperty Name="MatKhau" ColumnName="MatKhau" />
+          <ScalarProperty Name="VaiTroId" ColumnName="VaiTroId" />
+          <ScalarProperty Name="SinhVienId" ColumnName="SinhVienId" />
+          <ScalarProperty Name="CoVanHocTapId" ColumnName="CoVanHocTapId" />
+          <ScalarProperty Name="PhongCTSVId" ColumnName="PhongCTSVId" />
+          <ScalarProperty Name="NguoiGiamSatId" ColumnName="NguoiGiamSatId" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="VaiTroes">
+      <EntityTypeMapping TypeName="QLDRLModel.VaiTro">
+        <MappingFragment StoreEntitySet="VaiTro">
+          <ScalarProperty Name="VaiTroId" ColumnName="VaiTroId" />
+          <ScalarProperty Name="TenVaiTro" ColumnName="TenVaiTro" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>
